@@ -154,6 +154,7 @@
 
 #### 阅读/教育
 * [Safari Books Online](https://www.safaribooksonline.com/) - O'Reilly（动物书的出版社）创办的在线教育平台。成为ACM会员后可以免费使用
+* [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 #### 其他  
 * [Apple 教育商店](https://www.apple.com/cn-k12/shop) 以优惠价格购买苹果产品
