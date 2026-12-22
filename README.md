@@ -157,6 +157,7 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 * [The Wall Street Journal](https://education.wsj.com/) - ~\$4/month student digital subscription via SheerID (or free through participating university portals).
 * [The Economist](https://subscribenow.economist.com/student) - Up to **75% OFF** annual digital subscription via Student Beans / UNiDAYS / SheerID.
 * [Financial Times](https://university-subscription-finder.ft.com/) - Free institutional access finder for participating universities and discounted student subscriptions.
+* [Quizoly](https://quizoly.com/en) - Free quizzes with answers and explanations (geography, languages, general knowledge) and a new daily quiz, no sign-up. Available in 6 languages.
 
 ## Hardware & Official Stores
 
