@@ -124,6 +124,7 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 ## Reading & Learning
 
 * [O'Reilly Learning Platform (formerly Safari Books Online)](https://www.oreilly.com/) - Technical books, videos, and live events (check ACM membership perks for included access).
+* [Quizoly](https://quizoly.com/en) - Free quizzes with answers and explanations (geography, languages, general knowledge) and a new daily quiz, no sign-up. Available in 6 languages.
 
 ## Hardware, Store & Media
 
