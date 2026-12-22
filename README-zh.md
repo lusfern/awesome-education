@@ -2,6 +2,8 @@
 
 为学生收集支持教育优惠的软件、云服务与学习资源。开源项目离不开大家的支持和鼓励，欢迎提交 PR 或参加 [项目补完计划](https://github.com/wowlusitong/awesome-education/issues/2)。
 
+🌐 网站：[https://www.awesome-edu.com](https://www.awesome-edu.com)
+
 > 最近一次链接与政策核验：**2026-12**。所有条目均尽量使用**官方教育优惠页面**；部分第三方聚合平台（如 [Student App Centre](https://www.studentappcentre.com/)）目前已改为付费会员制（约 \$20/年），已单独说明，原失效的 `/discounts/...` 链接已清理。
 
 [English](README.md)

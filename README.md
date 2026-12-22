@@ -2,6 +2,8 @@
 
 A curated collection of verified education discounts for students, educators, and researchers.
 
+🌐 Website: [https://www.awesome-edu.com](https://www.awesome-edu.com)
+
 > Last link & policy audit: **2026-12**. Official vendor education pages are preferred. Third-party aggregators such as [Student App Centre](https://www.studentappcentre.com/) (now a paid membership at ~\$20/year) are noted explicitly, and 46 broken `/discounts/...` links have been removed.
 
 [中文](README-zh.md)
