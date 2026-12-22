@@ -1,147 +1,148 @@
 # awesome-education
-A collection of education discount.
+
+A curated collection of verified education discounts for students, educators, and researchers.
+
+> Last link & policy audit: **2026-12**. Official vendor education pages are preferred. Third-party aggregators such as [Student App Centre](https://www.studentappcentre.com/) (now a paid membership at ~\$20/year) are noted explicitly, and 46 broken `/discounts/...` links have been removed.
 
 [中文](README.md)
 
-#### Applications
-  * [Setapp](https://setapp.com/educational-discount) - 50% OFF
-  * [JetBrains](https://www.jetbrains.com/student/) -
-  * [Github 高级账户](https://education.github.com/) -
-  * [Paw](https://paw.cloud/purchase/students) - 30% OFF
-  * [Sketch](https://www.sketchapp.com/store/edu/) - 50% OFF
-  * [Ulysses](https://ulyssesapp.com/students/) - 50% OFF
-  * [Paste](https://www.studentappcentre.com/discounts/paste) - 30% OFF
-  * [XMind Pro](https://www.xmind.cn/pricing/) -
-  * [iThoughts](https://www.toketaware.com/discounts) - 50% OFF
-  * [Hype](https://tumult.com/store-edu/) - 40% OFF
-  * [iMazing](https://imazing.com/store/educational) - 30% OFF
-  * [1Password](https://www.studentappcentre.com/discounts/1password) -
-  * [LastPass](https://lastpass.com/edupromo.php) -
-  * [TodoList](https://todoist.com/education) - 50% OFF
-  * [Apple Music](https://support.apple.com/zh-cn/HT205928) -
-  * [Apple Pro App](https://www.apple.com/cn-k12/shop/product/BMGE2CH/A/pro-app-%E6%95%99%E8%82%B2%E5%A5%97%E8%A3%85) -
-  * [SaneBox](https://www.studentappcentre.com/discounts/sanebox) -
-  * [ActiveDock](https://www.studentappcentre.com/discounts/activedock) - 35% OFF
-  * [iRingg](https://www.studentappcentre.com/discounts/iringg) - 10% OFF
-  * [Command-Tab Plus](https://www.studentappcentre.com/discounts/command-tabplus) - 35% OFF
-  * [UnDistracted](https://www.studentappcentre.com/discounts/undistracted) - 35% OFF
-  * [AutoDesk](https://www.autodesk.com.cn/education/free-software/featured) - FREE
-  * [browserstack](https://www.browserstack.com/open-source?ref=pricing) - FREE
-  * [WiFi Explorer](https://www.adriangranados.com/educational-discount) - 50% OFF
-  * [Findings](https://community.findingsapp.com/t/student-discount-40/119) - 40% OFF
-  * [Timing](https://timingapp.com/contact) - 40% OFF
-  * [Xshell](http://www.netsarang.com/download/free_license.html) - FREE
-  * [Xftp](http://www.netsarang.com/download/free_license.html) - FREE
-  * [Printworks](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Disc Cover](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Swift Publisher](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Business Card Composer](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Art Text](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Labels & Addresses](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Concealer](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Image Tricks Pro](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Get Backup Pro](https://www.belightsoft.com/store/nonprofit) - 30% OFF
-  * [Substance](https://www.allegorithmic.com/buy/education) - FREE
-  * [DeskCover Pro](https://www.studentappcentre.com/discounts/deskcoverpro) - 35% OFF
-  * [MaxSnap](https://www.studentappcentre.com/discounts/maxsnap) - 35% OFF
-  * [Deckset](https://www.decksetapp.com/edu/) - 50% OFF
-  * [WALTR 2](https://www.studentappcentre.com/discounts/waltr2) - 30% OFF
-  * [Softorino YouTube Converter 2](https://www.studentappcentre.com/discounts/youtubeconverter2) - 20% OFF
-  * [BetterZip](https://www.studentappcentre.com/discounts/betterzip) - 30% OFF
-  * [DaisyDisk](https://www.studentappcentre.com/discounts/daisydisk) - 50% OFF
-  * [Soulver](http://www.acqualia.com/store/soulver?coupon=EduDiscount) - 20% OFF
-  * [Downie](https://www.studentappcentre.com/discounts/downie) - 50% OFF
-  * [Witch](https://www.studentappcentre.com/discounts/witch) - 25% OFF
-  * [Moom](https://www.studentappcentre.com/discounts/moom) - 25% OFF
-  * [Time Sink](https://www.studentappcentre.com/discounts/timesink) - 25% OFF
-  * [Desktop Curtain](https://www.studentappcentre.com/discounts/desktopcurtain) - 25% OFF
-  * [Keymo](https://www.studentappcentre.com/discounts/keymo) - 25% OFF
-  * [Leech](https://www.studentappcentre.com/discounts/leech) - 25% OFF
-  * [Resolutionator](https://www.studentappcentre.com/discounts/resolutionator) - 25% OFF
-  * [Butler](https://www.studentappcentre.com/discounts/butler) - 25% OFF
-  * [Focus](https://www.studentappcentre.com/discounts/focus1) - 50% OFF
-  * [LaunchBar](https://www.studentappcentre.com/discounts/launchbar) - 30% OFF
-  * [Little Snitch](https://www.studentappcentre.com/discounts/littlesnitch) - 30% OFF
-  * [Micro Snitch](https://www.studentappcentre.com/discounts/microsnitch) - 30% OFF
-  * [ImageFramer](https://www.studentappcentre.com/discounts/imageframer) - 30% OFF
-  * [Cashculator](https://www.studentappcentre.com/discounts/cashculator) - 30% OFF
-  * [Trickster](https://www.studentappcentre.com/discounts/trickster) - 30% OFF
-  * [PDF Expert](https://www.studentappcentre.com/discounts/pdfexpert) - 50% OFF
-  * [MarginNote 3](https://forum.marginnote.com/t/40-off-edu-code-for-marginnote-3-application-guide/239) - 40% OFF
-  * [Marked](https://www.studentappcentre.com/discounts/marked) - 50% OFF
-  * [NotePlan](https://www.studentappcentre.com/discounts/noteplan) - 30% OFF
-  * [Permute](https://www.studentappcentre.com/discounts/permute) - 50% OFF
-  * [SoundSource](https://www.studentappcentre.com/discounts/soundsource) - 15% OFF
-  * [Piezo](https://www.studentappcentre.com/discounts/piezo) - 15% OFF
-  * [Loopback](https://www.studentappcentre.com/discounts/loopback) - 15% OFF
-  * [Fission](https://www.studentappcentre.com/discounts/fission) - 15% OFF
-  * [Audio Hijack](https://www.studentappcentre.com/discounts/audiohijack) - 15% OFF
-  * [Airfoil](https://www.studentappcentre.com/discounts/airfoil) - 15% OFF
-  * [IconJar](https://www.studentappcentre.com/discounts/iconjar) - 20% OFF
-  * [Curio Professional](https://www.zengobi.com/curio/#buyacademic) - 35% OFF
-  * [RapidWeaver](https://www.realmacsoftware.com/store/) - 50% OFF
-  * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - 20% OFF
-  * [Flume Pro](https://www.studentappcentre.com/discounts/flume) - 70% OFF
-  * [PDFpen Pro](https://sites.fastspring.com/smile/product/catalog?coupon=EDUDISC2) - 30% OFF
-  * [Banktivity](https://www.iggsoftware.com/contact_support.php) - 20% OFF
-  * [MailMate](https://www.studentappcentre.com/discounts/mailmate) - 25% OFF
-  * [Tower](https://www.git-tower.com/support/contact?category=Sales%20Issue) - 50% OFF
-  * [App Tamer](https://www.studentappcentre.com/discounts/apptamer) - 50% OFF
-  * [Default Folder X](https://www.studentappcentre.com/discounts/defaultfolderx) - 50% OFF
-  * [Boom 2](https://www.studentappcentre.com/discounts/boom?rq=boom) - 30% OFF
-  * [CleanMyMac](https://macpaw.com/macpaw-educational-discount) - 30% OFF
-  * [CleanMyPC](https://macpaw.com/macpaw-educational-discount) - 30% OFF
-  * [Gemini](https://macpaw.com/macpaw-educational-discount) - 30% OFF
-  * [Wallpaper Wizard 2](https://macpaw.com/macpaw-educational-discount) - 30% OFF
-  * [Hider 2](https://macpaw.com/macpaw-educational-discount) - 30% OFF
-  * [Evernote](https://evernote.com/students) - 50% OFF
-  * [Hazel 4](https://www.studentappcentre.com/discounts/hazel) - 20% OFF
-  * [OmniOutliner](https://store.omnigroup.com/edu/f9120b1a58d1d6e1ffffffff) - 40% OFF
-  * [OmniPlan](https://store.omnigroup.com/edu/f91f0b1a58d1d6e1ffffffff) - 45% OFF
-  * [OmniFocus](https://store.omnigroup.com/edu/f9150b1a58d1d6e1ffffffff) - 40% OFF
-  * [OmniGraffle](https://store.omnigroup.com/edu/f9130b1a58d1d6e1ffffffff) - 40% OFF
-  * [Fantastical](https://flexibits.com/store?coupon=education) - 20% OFF
-  * Namecheap -
-  * [Capto](https://www.globaldelight.com/capto/educators) -
-  * [Trello](https://help.trello.com/article/1133-educational-discount) - 30% OFF
-  * [Slack](https://get.slack.help/hc/en-us/articles/206646877-Slack-for-Education) - 85% OFF
-  * [abstract](https://www.goabstract.com/pricing/) -
-  * [MATLAB](https://ww2.mathworks.cn/academia/tah-support-program/eligibility.html?s_tid=tfa_student_licenseCheck) -
-  * [Simulink](https://ww2.mathworks.cn/academia/tah-support-program/eligibility.html?s_tid=tfa_student_licenseCheck) -
-  * [Netlify](https://www.netlify.com/education/)
-  * [dropbox](https://www.dropbox.com/education)
-  * [Gurobi](http://www.gurobi.com/academia/for-universities)
-  * [Coding.net](https://coding.net/campus)
-  * [Axure](https://www.axure.com/edu) - Free, a prototyping software
-  * [Taskade](https://taskade.com) - 50% OFF with discount code students50. Real-time organization and collaboration tool for getting things done. 
+## Table of Contents
 
-#### [Github](https://education.github.com/)
-  * Github
-  * DigitalOcean
-  * Travis CI
-  * ATOM
-  * AWS Educate
-  * Bitnami
-  * CARTO
-  * CrowdFlower
-  * Datadog
-  * Flatiron School
-  * GitKraken
-  * HackHands
-  * Microsoft Imagine
-  * Namecheap
-  * SendGrid
-  * Sentry
-  * Stripe
-  * Taplytics
-  * Thinkful
-  * transifex
-  * Unreal Engine
+- [Development & DevTools](#development--devtools)
+- [Design & Creative](#design--creative)
+- [Productivity, Notes & Writing](#productivity-notes--writing)
+- [Utilities & System Tools](#utilities--system-tools)
+- [Academic & Engineering](#academic--engineering)
+- [Cloud & VPS](#cloud--vps)
+- [GitHub Student Developer Pack](#github-student-developer-pack)
+- [AI Study Tools](#ai-study-tools)
+- [Academic Memberships](#academic-memberships)
+- [Reading & Learning](#reading--learning)
+- [Hardware, Store & Media](#hardware-store--media)
+- [Removed / Discontinued](#removed--discontinued)
 
-#### MemberShips
-* [China Computer Federation(CCF)](https://www.ccf.org.cn/c/2017-02-22/582915.shtml) - Students can join CCF with a special fee, enjoying free digital communications.
-  * [Association for Computing Machinery(ACM)](https://www.ccf.org.cn/tjjracm/) - After joining CCF, students can join ACM with a special fee.
-  * [IEEE Computer Society(IEEE CS)](https://www.ccf.org.cn/membership/tjjrieeecs-acm/) - After joining CCF, students can join IEEE CS with a special fee.
+---
 
-#### Learning
-* [Safari Books Online](https://www.safaribooksonline.com/) - A learning platform founded by O'Reilly. Use freely by becoming ACM membership
+## Development & DevTools
+
+* [JetBrains](https://www.jetbrains.com/academy/student-pack/) - **Free** access to JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm, CLion, etc.) with annual renewal.
+* [GitHub Education](https://github.com/education) - Free GitHub Pro, GitHub Copilot Student, and partner offers (see [GitHub Student Developer Pack](#github-student-developer-pack)).
+* [RapidAPI for Mac (formerly Paw)](https://paw.cloud/purchase/students) - **Free** (since v4, no student discount needed).
+* [Tower](https://www.git-tower.com/support/contact?category=Sales%20Issue) - **50% OFF** (also available through GitHub Student Developer Pack).
+* [Xshell / Xftp](https://www.xshell.com/zh/all-downloads/) - **Free** license for home/school use.
+* [BrowserStack](https://www.browserstack.com/open-source?ref=pricing) - **Free** for open-source projects.
+* [1Password](https://github.com/education) - Free via the **GitHub Student Developer Pack** (includes developer tools / SSH Agent).
+* [Azure Education Hub (formerly Microsoft Imagine)](https://learn.microsoft.com/zh-cn/azure/education-hub/azure-dev-tools-teaching/program-faq) - Free developer tools and learning resources for students.
+
+## Design & Creative
+
+* [Figma](https://www.figma.com/education/) - **Free** Professional plan for verified students and educators.
+* [Sketch](https://www.sketch.com/education/) - **Free** for verified students and educators (upgraded from the old 50% discount).
+* [Adobe Substance 3D](https://substance3d.adobe.com/education/) - **Free** 12-month renewable license (formerly Allegorithmic) covering Painter, Designer, Sampler, Stager, and Modeler.
+* [Axure](https://www.axure.com/edu) - **Free** prototyping software.
+* [BeLight Software](https://www.belightsoft.com/store/nonprofit) - **30% OFF** Printworks, Swift Publisher, Art Text, Labels & Addresses, Disc Cover, Business Card Composer, Concealer, Image Tricks Pro, and Get Backup Pro.
+* [RapidWeaver](https://www.realmacsoftware.com/store/) - **50% OFF** education discount.
+* [Deckset](https://www.deckset.com/edu/) - **50% OFF** Markdown presentation tool.
+* [Hype](https://tumult.com/store-edu/) - **40% OFF** HTML5 animation tool.
+* [Curio Professional](https://www.zengobi.com/curio/#buyacademic) - **35% OFF**.
+* [Capto](https://www.globaldelight.com/capto/educators) - Educational discount for screen recording & video editing.
+
+## Productivity, Notes & Writing
+
+* [Notion](https://www.notion.com/product/notion-for-education) - **Free** Education Plus plan for individual workspaces (verified school email required).
+* [Setapp](https://app.setapp.com/educational-discount) - **20% OFF** annual Mac + iOS plan (requires `.edu` or recognized school email); see [app list](https://setapp.com/apps).
+* [Ulysses](https://ulysses.app/) - **\$10.99 / 6 months** (apply inside the Mac/iOS app with proof of enrollment).
+* [Xmind](https://xmind.cn/pricing) - Discounted annual Education Pro / Pro+ plans with student/educator verification.
+* [MarginNote 4](https://www.marginnote.com.cn/) - ~**35% OFF** Mac standalone DMG Standard edition (apply via school email to `service@marginnote.com`).
+* [Evernote](https://evernote.com/unidays) - Student discount on the first year via UNiDAYS / school email verification (typically 40%–50% OFF).
+* [Slack](https://slack.com/intl/zh-cn/help/articles/206646877) - **85% OFF** for qualifying educational institutions.
+* [Fantastical](https://flexibits.com/pricing?coupon=education) - **20% OFF** with coupon `education`.
+* [Timing](https://timingapp.com/contact) - **40% OFF** (contact support to apply).
+* [Findings](https://community.findingsapp.com/t/student-discount-40/119) - **40% OFF**.
+* [OmniOutliner / OmniPlan / OmniFocus / OmniGraffle](https://store.omnigroup.com/edu/f9150b1a58d1d6e1ffffffff) - **40%–45% OFF** via Omni Group Education Store.
+* [Banktivity](https://www.banktivity.com/content/contact/support_form.php) - **20% OFF** (contact support to apply).
+* [Dropbox Education](https://www.dropbox.com/education) - Institutional collaboration & cloud storage plans.
+
+## Utilities & System Tools
+
+* [iMazing](https://imazing.com/) - **30% OFF** with school email verification.
+* [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** (note: CleanMyPC was discontinued on April 22, 2025).
+* [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **50% OFF** via Intuitibits educational discount program.
+* [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
+* [Student App Centre](https://www.studentappcentre.com/) - Aggregates 160+ student discounts (Soulver, DaisyDisk, Downie, Permute, Little Snitch, Paste, BetterZip, etc.). **Note: requires a paid membership (~\$20/year after 7-day trial).**
+
+## Academic & Engineering
+
+* [Autodesk](https://www.autodesk.com.cn/education/edu-software/overview) - **Free** access to AutoCAD, Maya, 3ds Max, Fusion, and more (annual verification).
+* [MATLAB / Simulink](https://ww2.mathworks.cn/academia/tah-support-program/eligibility.html?s_tid=tfa_student_licenseCheck) - Campus-wide license eligibility check.
+* [Gurobi](https://www.gurobi.com/academics) - **Free** academic optimization solver license.
+
+## Cloud & VPS
+
+* [Microsoft Azure for Students](https://azure.microsoft.com/zh-cn/free/students/) - **\$100/year** free credit, no credit card required.
+* [Alibaba Cloud University](https://university.aliyun.com) - Student verification grants a **300 RMB** voucher for ECS, lightweight servers, and AI resources.
+* [Tencent Cloud Campus](https://cloud.tencent.com/act/campus) - Discounted cloud server and database bundles for students / under-25 users.
+* [Huawei Cloud Education](https://www.huaweicloud.com/edu/) - Campus cloud server plans, learning resources, and certifications.
+* [DigitalOcean](https://www.digitalocean.com/) - Free trial credits available through the GitHub Student Developer Pack.
+
+## GitHub Student Developer Pack
+
+Highlights available through [GitHub Education](https://github.com/education) (partner offers rotate periodically):
+
+* **GitHub**: GitHub Pro, **GitHub Copilot Student (Free)**, Codespaces, expanded Actions minutes
+* **Cloud & Backend**: Microsoft Azure for Students, DigitalOcean, MongoDB Atlas, Datadog, Sentry, SendGrid
+* **Domains & Security**: Namecheap (1-year `.me` domain), 1Password
+* **DevTools**: JetBrains IDEs, GitKraken, Tower
+* **Learning**: DataCamp, Frontend Masters, Educative
+* **Other**: Stripe, CARTO, Bitnami, Travis CI, Transifex, Unreal Engine
+
+## AI Study Tools
+
+* [Shiori](https://github.com/kaorii-ako/Shiori-v1) - Open-source AI study companion with Google Classroom sync, Gemini study plans, SRS flashcards, AI quiz generator, GPA predictor, and MCP server for Claude Code. ([Demo](https://shiori-v1.vercel.app))
+* [LearnX](https://learnx.pro) - AI exam prep and quiz generator from PDFs, slides, and notes (free to start).
+* [AshuTeacher](https://ashuteacher.vercel.app) - AI interactive blackboard & voice tutor PWA/Android app (freemium, 24+ languages).
+
+## Academic Memberships
+
+* [China Computer Federation (CCF)](https://www.ccf.org.cn/c/2017-02-22/582915.shtml) - Special student membership fee with free digital communications.
+  * [ACM](https://www.ccf.org.cn/tjjracm/) - Discounted student ACM membership after joining CCF.
+  * [IEEE CS](https://www.ccf.org.cn/membership/tjjrieeecs-acm/) - Discounted student IEEE CS membership after joining CCF.
+
+## Reading & Learning
+
+* [O'Reilly Learning Platform (formerly Safari Books Online)](https://www.oreilly.com/) - Technical books, videos, and live events (check ACM membership perks for included access).
+
+## Hardware, Store & Media
+
+* [Apple Education Store (China)](https://www.apple.com.cn/cn-edu/store) - Education pricing on Macs, iPads, and displays (iPod discontinued).
+* [Apple Music Student Plan (China)](https://support.apple.com/zh-cn/106008) - **7 RMB/month** (up to 48 months, annual UNiDAYS verification).
+* [Microsoft Education Store (China)](https://www.microsoftstore.com.cn/student) - Student discounts on Surface devices and accessories.
+* [Microsoft 365 Education (formerly Office 365 Education)](https://signup.microsoft.com/signup?sku=Education) - Free A1 tier OneDrive storage is now capped at **100 GB** (no longer 1 TB / unlimited).
+* [DJI Education (China)](https://store.dji.com/cn/pages/education) - Student and educator discount coupons.
+
+---
+
+## Removed / Discontinued
+
+<details>
+<summary>Click to view items removed in the 2026-12 audit</summary>
+
+- **REALWAY bed risers** (spam under Apple Education Store, unrelated redirect)
+- **Abstract** (`goabstract.com` discontinued; domain redirects to an unrelated contractor website)
+- **iThoughts** (toketaWare ceased trading on Jan 30, 2024)
+- **CleanMyPC** (discontinued by MacPaw on Apr 22, 2025)
+- **Apple Pro Apps Bundle for Education** (one-time bundle delisted from the store)
+- **Coding.net Campus** (404; CODING announced shutdown timeline through Sep 2028; replaced by [CNB](https://cnb.cool))
+- **CTYun / Baidu Cloud 2018 campus pages** (500 error / severely outdated)
+- **Todoist direct education discount** (404; legacy program retired)
+- **LastPass legacy `/edupromo.php`** (404)
+- **Netlify `/education/`** (404; no dedicated student plan)
+- **Taskade** (no standing student discount)
+- **Trello** (redirects to Atlassian Nonprofit discount, not student)
+- **PDFpen Pro** (coupon link redirects to TextExpander; sold to Nitro Software)
+- **Flume Pro** (legacy app, 404 link)
+- **iPod** (discontinued)
+- **GitHub Pack retired/renamed offers**: Atom, CrowdFlower, HackHands, Microsoft Imagine (now Azure Education Hub), Taplytics, Thinkful
+- **46 `studentappcentre.com/discounts/...` links** (all returned HTTP 404; consolidated into a single note)
+
+</details>
