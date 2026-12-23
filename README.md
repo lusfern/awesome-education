@@ -4,7 +4,7 @@ A curated collection of verified education discounts for students, educators, an
 
 🌐 Website: [https://www.awesome-edu.com](https://www.awesome-edu.com)
 
-> Last link & policy audit: **2026-12**. Official vendor education pages are preferred. Third-party aggregators such as [Student App Centre](https://www.studentappcentre.com/) (now a paid membership at ~\$20/year) are noted explicitly, and 46 broken `/discounts/...` links have been removed.
+> Last link & policy audit: **2026-12**. Only official vendor education discount pages and verified student programs are listed; broken links, discontinued products, self-promotions, and paid third-party aggregators have been removed.
 
 [中文](README-zh.md)
 
@@ -83,7 +83,6 @@ A curated collection of verified education discounts for students, educators, an
 * [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** (note: CleanMyPC was discontinued on April 22, 2025).
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **50% OFF** via Intuitibits educational discount program.
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
-* [Student App Centre](https://www.studentappcentre.com/) - Aggregates 160+ student discounts (Soulver, DaisyDisk, Downie, Permute, Little Snitch, Paste, BetterZip, etc.). **Note: requires a paid membership (~\$20/year after 7-day trial).**
 
 ## Academic & Engineering
 
@@ -113,9 +112,6 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 ## AI Study Tools
 
 * [Google Gemini (Google AI Pro / Plus for Students)](https://gemini.google/students/) - **12 months free** for eligible university students verified via SheerID (plan & regional availability vary).
-* [Shiori](https://github.com/kaorii-ako/Shiori-v1) - Open-source AI study companion with Google Classroom sync, Gemini study plans, SRS flashcards, AI quiz generator, GPA predictor, and MCP server for Claude Code. ([Demo](https://shiori-v1.vercel.app))
-* [LearnX](https://learnx.pro) - AI exam prep and quiz generator from PDFs, slides, and notes (free to start).
-* [AshuTeacher](https://ashuteacher.vercel.app) - AI interactive blackboard & voice tutor PWA/Android app (freemium, 24+ languages).
 
 ## Academic Memberships
 
@@ -163,6 +159,7 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 - **Flume Pro** (legacy app, 404 link)
 - **iPod** (discontinued)
 - **GitHub Pack retired/renamed offers**: Atom, CrowdFlower, HackHands, Microsoft Imagine (now Azure Education Hub), Taplytics, Thinkful
-- **46 `studentappcentre.com/discounts/...` links** (all returned HTTP 404; consolidated into a single note)
+- **Student App Centre** (all 46 `/discounts/...` links returned HTTP 404, and the platform now requires a paid ~\$20/year membership)
+- **Self-promoted / non-discount PRs**: LearnX (freemium, no student discount), AshuTeacher (pay-as-you-go credits, no student discount), Shiori (personal open-source project, no discount program)
 
 </details>

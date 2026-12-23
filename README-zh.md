@@ -4,7 +4,7 @@
 
 🌐 网站：[https://www.awesome-edu.com](https://www.awesome-edu.com)
 
-> 最近一次链接与政策核验：**2026-12**。所有条目均尽量使用**官方教育优惠页面**；部分第三方聚合平台（如 [Student App Centre](https://www.studentappcentre.com/)）目前已改为付费会员制（约 \$20/年），已单独说明，原失效的 `/discounts/...` 链接已清理。
+> 最近一次链接与政策核验：**2026-12**。本项目仅收录**官方教育优惠页面与经核验的学生福利**，已清理失效链接、停运产品、无教育折扣的推广/自荐项目及付费第三方聚合站。
 
 [English](README.md)
 
@@ -83,7 +83,6 @@
 * [MacPaw（CleanMyMac 等）](https://macpaw.com/macpaw-student-discount) - **7 折**，包含 CleanMyMac 等应用（注：CleanMyPC 已于 2025-04-22 停止维护）。
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **5 折**（Intuitibits 教育优惠计划），WiFi 无线网络分析工具。
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **8 折**（教育与非营利组织），数据恢复工具。
-* [Student App Centre](https://www.studentappcentre.com/) - 聚合 160+ 款 Mac/iOS/Web 学生优惠（含 Soulver、DaisyDisk、Downie、Permute、Little Snitch、Paste、BetterZip 等）；**注意：现需付费年费会员（约 \$20/年，提供 7 天试用）方可获取折扣码。**
 
 ## 学术与工程软件
 
@@ -113,9 +112,6 @@
 ## AI 学习工具
 
 * [Google Gemini（Google AI Pro / Plus 学生方案）](https://gemini.google/students/) - 符合条件的高校学生通过 SheerID 验证可享 **12 个月免费**（具体方案与可用地区以页面为准）。
-* [Shiori](https://github.com/kaorii-ako/Shiori-v1) - 开源 AI 学习助手（Google Classroom 同步、Gemini 学习计划、SRS 记忆卡片、AI 出题、GPA 预测）。([在线演示](https://shiori-v1.vercel.app))
-* [LearnX](https://learnx.pro) - AI 备考与测验生成工具，将 PDF、讲义和课堂笔记转化为间隔重复练习题（免费开始使用）。
-* [AshuTeacher](https://ashuteacher.vercel.app) - AI 互动黑板与学习助手 PWA / Android 应用（免费增值，支持 24+ 语言语音讲解、试卷解析与论文辅助）。
 
 ## 学术会员资格
 
@@ -169,6 +165,7 @@
 - **Flume Pro**：老牌第三方 Instagram 客户端，原优惠链接已 404，长期停止更新。
 - **iPod（Apple 教育商店下）**：产品线已停产。
 - **GitHub 教育包已停用/更名条目**：Atom、CrowdFlower、HackHands、Microsoft Imagine（已整合至 Azure 教育中心）、Taplytics、Thinkful。
-- **原 46 条 `studentappcentre.com/discounts/...` 链接**：全部返回 HTTP 404，且该平台已转为年费会员制（已统一合并为一个带说明的入口）。
+- **Student App Centre**：原 46 条 `/discounts/...` 链接全部 HTTP 404，且平台已改为付费年费会员制（约 \$20/年），已移除。
+- **自荐推广 / 非教育优惠 PR**：LearnX（普通 Freemium 商业产品，无学生折扣）、AshuTeacher（按量付费积分制，无学生折扣）、Shiori（个人开源项目自荐，无教育折扣）。
 
 </details>
