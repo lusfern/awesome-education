@@ -90,6 +90,7 @@ A curated collection of verified education discounts for students, educators, an
 * [Autodesk](https://www.autodesk.com.cn/education/edu-software/overview) - **Free** access to AutoCAD, Maya, 3ds Max, Fusion, and more (annual verification).
 * [MATLAB / Simulink](https://ww2.mathworks.cn/academia/tah-support-program/eligibility.html?s_tid=tfa_student_licenseCheck) - Campus-wide license eligibility check.
 * [Gurobi](https://www.gurobi.com/academics) - **Free** academic optimization solver license.
+* [GradeCalculator.top](https://gradecalculator.top/) - **Free** zero-cookie suite of 26 client-side grade, curve, EZ grader, and GPA calculators, including 8 official university GPA scales (UC, UT Austin, Rutgers, Purdue, and more).
 
 ## Cloud & VPS
 
