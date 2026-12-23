@@ -33,6 +33,7 @@ A curated collection of verified education discounts for students, educators, an
 * [Tower](https://www.git-tower.com/support/contact?category=Sales%20Issue) - **50% OFF** (also available through GitHub Student Developer Pack).
 * [Xshell / Xftp](https://www.xshell.com/zh/all-downloads/) - **Free** license for home/school use.
 * [BrowserStack](https://www.browserstack.com/open-source?ref=pricing) - **Free** for open-source projects.
+* [Sentry](https://sentry.io/for/education/) - **Free** Team plan for students and educators (error tracking and performance monitoring; apply with a school email).
 * [1Password](https://github.com/education) - Free via the **GitHub Student Developer Pack** (includes developer tools / SSH Agent).
 * [Termius](https://termius.com/education) - **Free** Pro & Team features via the **GitHub Student Developer Pack** (SSH/SFTP client).
 * [TablePlus](https://tableplus.com/) - **50% OFF** database client (email `support@tableplus.io` with your `.edu` email or student ID).
