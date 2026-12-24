@@ -33,6 +33,7 @@
 * [Tower](https://www.git-tower.com/support/contact?category=Sales%20Issue) - **5 折**（也可关注 GitHub 教育包内免费权益），Git 图形化客户端。
 * [Xshell / Xftp](https://www.xshell.com/zh/all-downloads/) - **免费**（家庭/学校用户可申请免费授权），终端与 FTP 工具。
 * [BrowserStack](https://www.browserstack.com/open-source?ref=pricing) - **免费**（开源项目可申请），跨浏览器与真机测试平台。
+* [Sentry](https://sentry.io/for/education/) - **免费**使用 Team 方案，面向学生与教师（错误追踪与性能监控，需使用学校邮箱申请）。
 * [1Password](https://github.com/education) - 通过 **GitHub Student Developer Pack** 可免费使用（含开发者工具 / SSH Agent 等）。
 * [Termius](https://termius.com/education) - 通过 **GitHub Student Developer Pack** **免费**使用 Pro 与 Team 功能（SSH/SFTP 客户端）。
 * [TablePlus](https://tableplus.com/) - **5 折**（使用 `.edu` 邮箱或附学生证邮件联系 `support@tableplus.io` 申请），数据库客户端。
