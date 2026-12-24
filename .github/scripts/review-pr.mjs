@@ -314,13 +314,66 @@ async function inspectUrl(rawUrl) {
   return info;
 }
 
-async function inspectAuthorActivity(authorLogin) {
+const GENERIC_HOSTS = new Set([
+  "github.com",
+  "gitlab.com",
+  "bitbucket.org",
+  "google.com",
+  "youtube.com",
+  "microsoft.com",
+  "apple.com",
+  "vercel.app",
+  "netlify.app",
+  "pages.dev",
+  "github.io",
+]);
+
+function extractMatchTokens(addedLines, addedUrls) {
+  const tokens = new Set();
+
+  for (const rawUrl of addedUrls) {
+    try {
+      const u = new URL(rawUrl);
+      const host = u.hostname.toLowerCase().replace(/^www\./, "");
+      if (host === "github.com") {
+        const parts = u.pathname.split("/").filter(Boolean);
+        if (parts.length >= 2) {
+          tokens.add(`${parts[0]}/${parts[1]}`.toLowerCase());
+          if (parts[1].length >= 4) tokens.add(parts[1].toLowerCase());
+        }
+      } else if (host && !GENERIC_HOSTS.has(host)) {
+        tokens.add(host);
+        const primaryLabel = host.split(".")[0];
+        if (primaryLabel && primaryLabel.length >= 4) {
+          tokens.add(primaryLabel);
+        }
+      }
+    } catch {
+      // ignore invalid URL
+    }
+  }
+
+  const mdLinkRegex = /\[([^\]]+)\]\(https?:\/\/[^\s)]+\)/g;
+  for (const item of addedLines) {
+    for (const m of item.line.matchAll(mdLinkRegex)) {
+      const label = m[1].trim().toLowerCase();
+      if (label.length >= 4 && !/^(demo|link|website|here|docs|github)$/.test(label)) {
+        tokens.add(label);
+      }
+    }
+  }
+
+  return [...tokens];
+}
+
+async function inspectAuthorActivity(authorLogin, matchTokens = []) {
   const result = {
     author: authorLogin,
     totalRecentPrs: 0,
     otherReposCount: 0,
     awesomeListReposCount: 0,
     awesomeListRepos: [],
+    relatedPrs: [],
     samplePrs: [],
     error: null,
   };
@@ -346,14 +399,24 @@ async function inspectAuthorActivity(authorLogin) {
       if (AWESOME_REPO_PATTERN.test(repoFull)) {
         awesomeRepos.add(repoFull);
       }
+
+      const prSummary = {
+        repo: repoFull,
+        number: item.number,
+        title: item.title,
+        state: item.state,
+        url: item.html_url,
+      };
+
+      const haystack = `${item.title || ""} ${item.body || ""}`.toLowerCase();
+      const isRelated =
+        matchTokens.length > 0 && matchTokens.some((tok) => haystack.includes(tok));
+      if (isRelated && result.relatedPrs.length < 8) {
+        result.relatedPrs.push(prSummary);
+      }
+
       if (result.samplePrs.length < 8) {
-        result.samplePrs.push({
-          repo: repoFull,
-          number: item.number,
-          title: item.title,
-          state: item.state,
-          url: item.html_url,
-        });
+        result.samplePrs.push(prSummary);
       }
     }
 
@@ -506,12 +569,19 @@ function buildCommentMarkdown({ pr, checks, urlReports, authorActivity, aiResult
     } |`
   );
 
+  const relatedSuffix =
+    authorActivity.relatedPrs.length > 0
+      ? ` — **${authorActivity.relatedPrs.length}** related to this PR`
+      : "";
+
   const spamFlag =
     authorActivity.awesomeListReposCount >= 3
-      ? `⚠️ Recently opened PRs in **${authorActivity.awesomeListReposCount}** other \`awesome\` / list repositories (review content to distinguish self-promotion from curation)`
+      ? `⚠️ Recently opened PRs in **${authorActivity.awesomeListReposCount}** other \`awesome\` / list repositories${relatedSuffix}`
       : authorActivity.awesomeListReposCount > 0
-        ? `ℹ️ Recently opened PRs in ${authorActivity.awesomeListReposCount} other \`awesome\` / list repositories`
-        : "✅ No bulk cross-repo awesome-list submissions detected";
+        ? `ℹ️ Recently opened PRs in ${authorActivity.awesomeListReposCount} other \`awesome\` / list repositories${relatedSuffix}`
+        : authorActivity.relatedPrs.length > 0
+          ? `ℹ️ Found **${authorActivity.relatedPrs.length}** related PR(s) in other repositories`
+          : "✅ No bulk cross-repo awesome-list submissions detected";
 
   lines.push(`| Cross-repo activity (@${pr.user.login}) | ${spamFlag} |`);
   lines.push("");
@@ -548,14 +618,14 @@ function buildCommentMarkdown({ pr, checks, urlReports, authorActivity, aiResult
     lines.push("");
   }
 
-  // Author sample PRs if notable
-  if (authorActivity.awesomeListReposCount >= 2 && authorActivity.samplePrs.length > 0) {
+  // Only list PRs in other repos related to the current PR's link/product
+  if (authorActivity.relatedPrs.length > 0) {
     lines.push(
       "<details>",
-      `<summary>Recent PRs by @${pr.user.login} in other repositories (${authorActivity.samplePrs.length} samples)</summary>`,
+      `<summary>Related PRs by @${pr.user.login} in other repositories (${authorActivity.relatedPrs.length})</summary>`,
       ""
     );
-    for (const item of authorActivity.samplePrs) {
+    for (const item of authorActivity.relatedPrs) {
       const ref = item.url
         ? `[\`${item.repo}#${item.number}\`](${item.url})`
         : `\`${item.repo}\``;
@@ -664,10 +734,12 @@ async function main() {
     selfPromoDisclosure,
   };
 
+  const matchTokens = extractMatchTokens(addedLines, addedUrls);
+
   // Run URL fetches & author cross-repo check in parallel
   const [urlReports, authorActivity] = await Promise.all([
     Promise.all(addedUrls.map((u) => inspectUrl(u))),
-    inspectAuthorActivity(pr.user.login),
+    inspectAuthorActivity(pr.user.login, matchTokens),
   ]);
 
   const aiContext = {
