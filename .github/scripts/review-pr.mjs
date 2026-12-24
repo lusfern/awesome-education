@@ -349,8 +349,10 @@ async function inspectAuthorActivity(authorLogin) {
       if (result.samplePrs.length < 8) {
         result.samplePrs.push({
           repo: repoFull,
+          number: item.number,
           title: item.title,
           state: item.state,
+          url: item.html_url,
         });
       }
     }
@@ -554,7 +556,10 @@ function buildCommentMarkdown({ pr, checks, urlReports, authorActivity, aiResult
       ""
     );
     for (const item of authorActivity.samplePrs) {
-      lines.push(`- \`${item.repo}\` (${item.state}): ${item.title}`);
+      const ref = item.url
+        ? `[\`${item.repo}#${item.number}\`](${item.url})`
+        : `\`${item.repo}\``;
+      lines.push(`- ${ref} (${item.state}): ${item.title}`);
     }
     lines.push("", "</details>", "");
   }
