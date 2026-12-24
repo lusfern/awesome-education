@@ -393,9 +393,8 @@ Return ONLY valid JSON matching this schema:
   "is_official_edu_discount": boolean,
   "is_self_promo_or_backlink_spam": boolean,
   "category_fit": "good" | "mismatch" | "n/a",
-  "summary_zh": "1-2 sentence concise Chinese conclusion for the maintainer",
-  "reasons_zh": ["bullet reason 1 in Chinese", "bullet reason 2 in Chinese"],
-  "suggested_reply_en": "A polite, concise English comment the maintainer can copy-paste to reply to the PR author"
+  "summary": "1-2 sentence concise, polite English summary visible to both the maintainer and the PR author",
+  "reasons": ["concise English bullet point 1", "concise English bullet point 2"]
 }`;
 
   const userPayload = JSON.stringify(context, null, 2);
@@ -463,93 +462,95 @@ function escapePipes(str) {
 function buildCommentMarkdown({ pr, checks, urlReports, authorActivity, aiResult }) {
   const verdict = aiResult.review?.verdict || "needs_changes";
   const verdictBadge = {
-    approve_recommended: "✅ **建议合并（疑似合规教育优惠）**",
-    needs_changes: "🟡 **需人工复核 / 补充修改**",
-    reject_recommended: "🔴 **建议关闭（疑似非教育优惠 / 推广 / 刷外链）**",
+    approve_recommended: "✅ **Recommended to Merge** (verified official education discount)",
+    needs_changes: "🟡 **Needs Maintainer Review / Minor Changes**",
+    reject_recommended: "🔴 **Likely Out of Scope** (non-discount / self-promotion / backlink spam)",
   }[verdict];
 
   const lines = [
     COMMENT_MARKER,
-    `### 🤖 自动初审报告`,
+    `### 🤖 Automated PR Review`,
     "",
-    `**初审结论**：${verdictBadge}` +
-      (aiResult.review?.confidence ? `（置信度：\`${aiResult.review.confidence}\`）` : ""),
+    `**Verdict**: ${verdictBadge}` +
+      (aiResult.review?.confidence ? ` (confidence: \`${aiResult.review.confidence}\`)` : ""),
     "",
   ];
 
-  if (aiResult.review?.summary_zh) {
-    lines.push(`> ${aiResult.review.summary_zh}`, "");
+  if (aiResult.review?.summary) {
+    lines.push(`> ${aiResult.review.summary}`, "");
   }
 
   if (aiResult.error && !aiResult.review) {
     lines.push(
-      `> ⚠️ AI 推理调用失败（已降级为规则预检模式）：\`${aiResult.error.slice(0, 180)}\``,
+      `> ⚠️ AI review unavailable (degraded to automated pre-checks only): \`${aiResult.error.slice(0, 180)}\``,
       ""
     );
   }
 
   // Deterministic signals summary
-  lines.push("#### 1. 自动化预检信号", "");
-  lines.push("| 检查项 | 结果 |");
+  lines.push("#### 1. Automated Pre-checks", "");
+  lines.push("| Check | Result |");
   lines.push("| --- | --- |");
   lines.push(
-    `| 修改文件 | ${checks.changedFiles.map((f) => `\`${f}\``).join(", ") || "无"} ${
-      checks.unexpectedFiles.length > 0 ? "⚠️ 含非 README 文件" : ""
+    `| Changed files | ${checks.changedFiles.map((f) => `\`${f}\``).join(", ") || "None"} ${
+      checks.unexpectedFiles.length > 0 ? "⚠️ Includes non-README files" : ""
     } |`
   );
   lines.push(
-    `| 作者自荐披露信号 | ${
-      checks.selfPromoDisclosure ? "⚠️ PR 正文含作者维护/自荐表述" : "未检测到显式自荐词"
+    `| Affiliation / self-promo disclosure | ${
+      checks.selfPromoDisclosure
+        ? "⚠️ PR body mentions author/maintainer affiliation"
+        : "No explicit self-promotion keywords detected"
     } |`
   );
 
   const spamFlag =
     authorActivity.awesomeListReposCount >= 3
-      ? `⚠️ 近期向 **${authorActivity.awesomeListReposCount}** 个其他 \`awesome/列表\` 仓库提交过 PR（请结合内容区分站群自荐与社区整理者）`
+      ? `⚠️ Recently opened PRs in **${authorActivity.awesomeListReposCount}** other \`awesome\` / list repositories (review content to distinguish self-promotion from curation)`
       : authorActivity.awesomeListReposCount > 0
-        ? `ℹ️ 近期向 ${authorActivity.awesomeListReposCount} 个其他 \`awesome/列表\` 仓库提交过 PR`
-        : "✅ 未发现跨仓库批量提交 awesome 列表行为";
+        ? `ℹ️ Recently opened PRs in ${authorActivity.awesomeListReposCount} other \`awesome\` / list repositories`
+        : "✅ No bulk cross-repo awesome-list submissions detected";
 
-  lines.push(`| 作者跨仓库行为（@${pr.user.login}） | ${spamFlag} |`);
+  lines.push(`| Cross-repo activity (@${pr.user.login}) | ${spamFlag} |`);
   lines.push("");
 
   // URL check table
   if (urlReports.length > 0) {
-    lines.push("#### 2. 新增链接核验", "");
-    lines.push("| URL | HTTP 状态 | 网页标题 / 跳转 | 教育优惠关键词命中 |");
+    lines.push("#### 2. URL Verification", "");
+    lines.push("| URL | HTTP Status | Page Title / Redirect | Education Keywords |");
     lines.push("| --- | --- | --- | --- |");
     for (const u of urlReports) {
       const statusText = u.error
-        ? `❌ 失败 (${escapePipes(u.error.slice(0, 50))})`
+        ? `❌ Failed (${escapePipes(u.error.slice(0, 50))})`
         : u.ok
           ? `✅ ${u.status}`
           : `⚠️ ${u.status}`;
       const titleText =
-        escapePipes(u.title || "(无标题)").slice(0, 70) +
-        (u.hostChanged ? ` (跳转至 \`${getRootHost(u.finalUrl)}\`)` : "");
+        escapePipes(u.title || "(No title)").slice(0, 70) +
+        (u.hostChanged ? ` (redirected to \`${getRootHost(u.finalUrl)}\`)` : "");
       const kwText =
         u.eduKeywordHits.length > 0
           ? u.eduKeywordHits.slice(0, 6).map((k) => `\`${k}\``).join(", ")
-          : "⚠️ 未命中常见教育优惠词";
+          : "⚠️ None detected";
       lines.push(`| ${escapePipes(u.url)} | ${statusText} | ${titleText} | ${kwText} |`);
     }
     lines.push("");
   }
 
   // AI Reasons
-  if (aiResult.review?.reasons_zh?.length > 0) {
-    lines.push("#### 3. 审核要点", "");
-    for (const r of aiResult.review.reasons_zh) {
+  if (aiResult.review?.reasons?.length > 0) {
+    lines.push("#### 3. Review Notes", "");
+    for (const r of aiResult.review.reasons) {
       lines.push(`- ${r}`);
     }
     lines.push("");
   }
 
-  // Author sample PRs if suspicious
+  // Author sample PRs if notable
   if (authorActivity.awesomeListReposCount >= 2 && authorActivity.samplePrs.length > 0) {
     lines.push(
       "<details>",
-      `<summary>查看 @${pr.user.login} 近期在其他仓库的 PR 记录（${authorActivity.samplePrs.length} 条示例）</summary>`,
+      `<summary>Recent PRs by @${pr.user.login} in other repositories (${authorActivity.samplePrs.length} samples)</summary>`,
       ""
     );
     for (const item of authorActivity.samplePrs) {
@@ -558,27 +559,11 @@ function buildCommentMarkdown({ pr, checks, urlReports, authorActivity, aiResult
     lines.push("", "</details>", "");
   }
 
-  // Suggested reply for maintainer
-  if (aiResult.review?.suggested_reply_en) {
-    lines.push(
-      "<details>",
-      "<summary>📋 维护者参考英文回复模板（可按需复制回复或直接操作）</summary>",
-      "",
-      aiResult.review.suggested_reply_en
-        .split("\n")
-        .map((l) => `> ${l}`)
-        .join("\n"),
-      "",
-      "</details>",
-      ""
-    );
-  }
-
   lines.push(
     "---",
     `<sub>🤖 Automated triage by GitHub Actions${
       aiResult.model ? ` (${aiResult.model})` : ""
-    } · 稳妥模式：仅提供审核参考与标签，不会自动合并或关闭 PR。</sub>`
+    } · Advisory only: this bot comments and applies labels, and never auto-merges or auto-closes PRs.</sub>`
   );
 
   return lines.join("\n");
