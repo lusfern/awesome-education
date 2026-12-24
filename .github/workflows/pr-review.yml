@@ -1,0 +1,48 @@
+name: Automated PR Review
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Pull request number to review manually"
+        required: true
+        type: number
+
+concurrency:
+  group: pr-review-${{ github.event.pull_request.number || inputs.pr_number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+  models: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    # Skip draft PRs and bot-authored PRs on automatic triggers; always allow manual workflow_dispatch.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.draft != true &&
+       !endsWith(github.event.pull_request.user.login, '[bot]'))
+    steps:
+      # Security: on pull_request_target, checkout checks out the trusted base branch (master),
+      # never untrusted fork code from the PR head.
+      - name: Checkout base branch
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run PR review bot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
+          REVIEW_MODEL: ${{ vars.REVIEW_MODEL || 'openai/gpt-4.1-mini' }}
+        run: node .github/scripts/review-pr.mjs
