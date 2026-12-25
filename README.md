@@ -123,6 +123,7 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 ## Reading & Learning
 
 * [O'Reilly Learning Platform (formerly Safari Books Online)](https://www.oreilly.com/) - Technical books, videos, and live events (check ACM membership perks for included access).
+* [Word Atlas (词光)](https://github.com/designfuchen/word-atlas) - Free open-source (MIT + CC BY 4.0, 6,260+ ★) 7,298-word illustrated English academic & IELTS vocabulary dataset with zero-signup web explorer ([Web App](https://0xlei.tech/words/)) and offline iOS FSRS-6 companion.
 
 ## Hardware, Store & Media
 
