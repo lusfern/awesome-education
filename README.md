@@ -4,8 +4,6 @@ A curated collection of verified education discounts for students, educators, an
 
 🌐 Website: [https://www.awesome-edu.com](https://www.awesome-edu.com)
 
-> Last link & policy audit: **2026-12**. Only official vendor education discount pages and verified student programs are listed; broken links, discontinued products, self-promotions, and paid third-party aggregators have been removed.
-
 [中文](README-zh.md)
 
 ## Table of Contents
@@ -20,7 +18,8 @@ A curated collection of verified education discounts for students, educators, an
 - [AI Study Tools](#ai-study-tools)
 - [Academic Memberships](#academic-memberships)
 - [Reading & Learning](#reading--learning)
-- [Hardware, Store & Media](#hardware-store--media)
+- [Hardware & Official Stores](#hardware--official-stores)
+- [Media, Streaming & Lifestyle](#media-streaming--lifestyle)
 - [Removed / Discontinued](#removed--discontinued)
 
 ---
@@ -29,6 +28,10 @@ A curated collection of verified education discounts for students, educators, an
 
 * [JetBrains](https://www.jetbrains.com/academy/student-pack/) - **Free** access to JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm, CLion, etc.) with annual renewal.
 * [GitHub Education](https://github.com/education) - Free GitHub Pro, GitHub Copilot Student, and partner offers (see [GitHub Student Developer Pack](#github-student-developer-pack)).
+* [Unity Student Plan](https://unity.com/products/unity-student) - **Free** license for students aged 16+ (includes Unity Pro Editor, Unity Cloud features, and asset perks; SheerID verification).
+* [Navicat (Academic Partner Program)](https://www.navicat.com/en/sponsorship/education) - **Free** 1-year renewable non-commercial licenses (Navicat Premium, Data Modeler, etc.) for students and educators.
+* [Shodan](https://help.shodan.io/the-basics/academic-upgrade) - **Free** Academic Upgrade with monthly query/scan credits (register with an academic email address).
+* [GitKraken](https://www.gitkraken.com/github-student-developer-pack-bundle) - **Free for 6 months**, followed by **75%–80% OFF** Pro while enrolled (via GitHub Student Developer Pack).
 * [RapidAPI for Mac (formerly Paw)](https://paw.cloud/purchase/students) - **Free** (since v4, no student discount needed).
 * [Tower](https://www.git-tower.com/support/contact?category=Sales%20Issue) - **50% OFF** (also available through GitHub Student Developer Pack).
 * [Xshell / Xftp](https://www.xshell.com/zh/all-downloads/) - **Free** license for home/school use.
@@ -44,12 +47,18 @@ A curated collection of verified education discounts for students, educators, an
 
 * [Figma](https://www.figma.com/education/) - **Free** Professional plan for verified students and educators.
 * [Framer](https://www.framer.com/education/students/) - **Free** Basic annual plan (includes custom domain & portfolio hosting for verified students).
-* [Sketch](https://www.sketch.com/education/) - **Free** for verified students and educators (upgraded from the old 50% discount).
+* [Sketch](https://www.sketch.com/education/) - **Free** for verified students and educators.
 * [Adobe Creative Cloud (Students & Teachers)](https://www.adobe.com/creativecloud/buy/students.html) - Steep discount for Year 1 (~$15.99/mo in the US) covering Photoshop, Illustrator, Premiere Pro, etc.
 * [Adobe Substance 3D](https://substance3d.adobe.com/education/) - **Free** 12-month renewable license (formerly Allegorithmic) covering Painter, Designer, Sampler, Stager, and Modeler.
 * [Canva for Education](https://www.canva.com/education/) - **Free** for eligible K-12 students and teachers (university students can check GitHub Student Developer Pack offers).
 * [Affinity](https://www.affinity.studio/) - **Free** for eligible K-12 schools, teachers, and students under the Canva Education umbrella.
 * [Axure](https://www.axure.com/edu) - **Free** prototyping software.
+* [Maxon One (Cinema 4D / ZBrush / Redshift)](https://www.maxon.net/en/educational-licenses) - Heavily discounted annual student license (~\$60–\$80/yr vs. \$1,200+ retail; SheerID verification).
+* [Rhino 3D](https://www.rhino3d.com/en/for/education/) - ~**80% OFF** perpetual educational license (no watermarks; commercial use permitted even after graduation).
+* [SketchUp](https://sketchup.trimble.com/en/plans-and-pricing) - **Free** for K-12 schools (*SketchUp for Schools*); discounted annual plans for Higher Education students.
+* [Capture One](https://www.captureone.com/en/education) - **75% OFF** for students (65% OFF for teachers) on All in One subscriptions via SheerID.
+* [Ableton Live](https://www.ableton.com/en/shop/education/) - **50% OFF** Standard and Suite editions for eligible students and teachers (full feature set).
+* [Avid Pro Tools](https://www.avid.com/education) - Discounted EDU annual subscriptions for students and teachers (verified via Proxi.id).
 * [BeLight Software](https://www.belightsoft.com/store/nonprofit) - **30% OFF** Printworks, Swift Publisher, Art Text, Labels & Addresses, Disc Cover, Business Card Composer, Concealer, Image Tricks Pro, and Get Backup Pro.
 * [RapidWeaver](https://www.realmacsoftware.com/store/) - **50% OFF** education discount.
 * [Deckset](https://www.deckset.com/edu/) - **50% OFF** Markdown presentation tool.
@@ -60,10 +69,16 @@ A curated collection of verified education discounts for students, educators, an
 ## Productivity, Notes & Writing
 
 * [Notion](https://www.notion.com/product/notion-for-education) - **Free** Education Plus plan for individual workspaces (verified school email required).
+* [Obsidian](https://obsidian.md/pricing) - **40% OFF** Obsidian Sync and Obsidian Publish add-ons with an educational email (core app is free).
+* [Yuque (语雀公益计划)](https://www.yuque.com/) - **Free** annual Pro membership for verified mainland China university students and educators (`.edu.cn` email verification, renewable while enrolled).
 * [Craft](https://www.craft.do/education) - **Free** Education Pro plan with a verified school email.
+* [Microsoft 365 Education (formerly Office 365 Education)](https://signup.microsoft.com/signup?sku=Education) - Free A1 tier with school email (OneDrive storage is capped at **100 GB**, no longer 1 TB / unlimited).
+* [WPS 365 Education (China)](https://365.wps.cn) - Campus-licensed cloud sync, PDF conversion, and Office features via university SSO.
 * [Overleaf](https://www.overleaf.com/user/subscription/plans) - Discounted student plans (or free Pro if your university has an Overleaf Commons license).
+* [EndNote](https://endnote.com/buy/) - Discounted perpetual student license for reference management (also free at many universities via site licenses).
 * [Readwise / Reader](https://readwise.io/pricing) - **50% OFF** for students and academics (email `hello@readwise.io` with proof of status before subscribing).
 * [Grammarly](https://www.grammarly.com/edu) - Student discounts (commonly 25%–50% OFF) via SheerID / UNiDAYS / Student Beans.
+* [Dashlane](https://support.dashlane.com/hc/en-us/articles/202699021-Free-Dashlane-Premium-for-eligible-students) - **Free 1-year** Dashlane Premium password manager with a verified school email (excludes VPN).
 * [Raycast Pro](https://www.raycast.com/pricing) - **50% OFF** Pro plan with student verification (includes cloud sync and Raycast AI).
 * [Setapp](https://app.setapp.com/educational-discount) - **20% OFF** annual Mac + iOS plan (requires `.edu` or recognized school email); see [app list](https://setapp.com/apps).
 * [Ulysses](https://ulysses.app/) - **\$10.99 / 6 months** (apply inside the Mac/iOS app with proof of enrollment).
@@ -80,16 +95,27 @@ A curated collection of verified education discounts for students, educators, an
 
 ## Utilities & System Tools
 
+* [Parallels Desktop](https://www.parallels.com/plans/education/) - **50% OFF** Standard and Pro editions for verified students and educators (run Windows/Linux on Mac).
+* [CleanShot X](https://cleanshot.com/) - **30% OFF** Mac screenshot & screen recording tool (apply with a `.edu` / school email; also included in Setapp).
 * [iMazing](https://imazing.com/) - **30% OFF** with school email verification.
-* [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** (note: CleanMyPC was discontinued on April 22, 2025).
+* [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** MacPaw apps.
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **50% OFF** via Intuitibits educational discount program.
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
 
 ## Academic & Engineering
 
 * [Autodesk](https://www.autodesk.com.cn/education/edu-software/overview) - **Free** access to AutoCAD, Maya, 3ds Max, Fusion, and more (annual verification).
+* [SOLIDWORKS](https://www.solidworks.com/product/students) - **Free** SOLIDWORKS Design Standard for Students desktop edition (educational watermark; paid student tiers available for advanced simulation/cloud).
+* [Ansys Student](https://ansys.synopsys.com/academic/students) - **Free** simulation bundle (Mechanical, CFD, Discovery, etc.) via SheerID verification (Windows 64-bit, mesh size limits apply).
+* [Altium Designer (Student Lab)](https://www.altium.com/education/students) - **Free** annually renewable PCB design license with university email verification.
 * [MATLAB / Simulink](https://ww2.mathworks.cn/academia/tah-support-program/eligibility.html?s_tid=tfa_student_licenseCheck) - Campus-wide license eligibility check.
+* [Wolfram Mathematica](https://www.wolfram.com/mathematica/pricing/students/) - Discounted student subscriptions (or free if covered by your university's site license).
 * [Gurobi](https://www.gurobi.com/academics) - **Free** academic optimization solver license.
+* [Tableau for Students](https://www.tableau.com/academic/students) - **Free** academic license for data visualization and analytics.
+* [SAS OnDemand for Academics](https://www.sas.com/en_us/software/on-demand-for-academics.html) - **Free** cloud-based SAS statistical software for students and educators.
+* [Stata](https://www.stata.com/order/) - Discounted student licenses (e.g., Stata/BE starting around \$48 for 6 months with proof of enrollment).
+* [GraphPad Prism](https://www.graphpad.com/how-to-buy/) - Discounted annual student subscriptions (Standard and Pro) with student ID verification.
+* [Esri ArcGIS](https://www.esri.com/en-us/industries/higher-education/overview) - Discounted student use licenses and free temporary access via official Esri MOOCs.
 
 ## Cloud & VPS
 
@@ -104,7 +130,7 @@ A curated collection of verified education discounts for students, educators, an
 Highlights available through [GitHub Education](https://github.com/education) (partner offers rotate periodically):
 
 * **GitHub**: GitHub Pro, **GitHub Copilot Student (Free)**, Codespaces, expanded Actions minutes
-* **Cloud & Backend**: Microsoft Azure for Students, DigitalOcean, MongoDB Atlas, Datadog, Sentry, SendGrid
+* **Cloud & Backend**: Microsoft Azure for Students, Heroku, DigitalOcean, MongoDB Atlas, Datadog, Sentry, SendGrid
 * **Domains & Security**: Namecheap (1-year `.me` domain), 1Password
 * **DevTools**: JetBrains IDEs, GitKraken, Tower
 * **Learning**: DataCamp, Frontend Masters, Educative
@@ -113,6 +139,8 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 ## AI Study Tools
 
 * [Google Gemini (Google AI Pro / Plus for Students)](https://gemini.google/students/) - **12 months free** for eligible university students verified via SheerID (plan & regional availability vary).
+* [Perplexity Education Pro](https://www.perplexity.ai/students) - **50% OFF** Perplexity Pro (~\$10/mo) for verified students and educators via SheerID.
+* [Replit Core](https://replit.com/edu) - **50% OFF** Replit Core (~\$10/mo, includes Replit Agent) with verified school email.
 
 ## Academic Memberships
 
@@ -123,19 +151,41 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 ## Reading & Learning
 
 * [O'Reilly Learning Platform (formerly Safari Books Online)](https://www.oreilly.com/) - Technical books, videos, and live events (check ACM membership perks for included access).
+* [DataCamp](https://www.datacamp.com/campaign/student-plan) - **50% OFF** annual Premium Student Plan (plus 3 months free via GitHub Student Developer Pack).
+* [Codecademy](https://www.codecademy.com/student-center) - **35%–50% OFF** Pro membership via Student Beans verification.
+* [The New York Times](https://www.nytimes.com/activate-access/edu-access) - **Free** campus pass at participating universities (or ~\$1/week student digital rate).
+* [The Wall Street Journal](https://education.wsj.com/) - ~\$4/month student digital subscription via SheerID (or free through participating university portals).
+* [The Economist](https://subscribenow.economist.com/student) - Up to **75% OFF** annual digital subscription via Student Beans / UNiDAYS / SheerID.
+* [Financial Times](https://university-subscription-finder.ft.com/) - Free institutional access finder for participating universities and discounted student subscriptions.
 
-## Hardware, Store & Media
+## Hardware & Official Stores
 
-* [Apple Education Store (China)](https://www.apple.com.cn/cn-edu/store) - Education pricing on Macs, iPads, and displays (iPod discontinued).
+* [Apple Education Store (China)](https://www.apple.com.cn/cn-edu/store) / [US](https://www.apple.com/us-ed/shop) - Education pricing on Macs, iPads, and displays.
+* [Microsoft Education Store (China)](https://www.microsoftstore.com.cn/student) / [US](https://www.microsoft.com/en-us/store/b/education) - Student discounts on Surface devices and accessories.
+* [Dell Education (US)](https://www.dell.com/en-us/lp/student-discounts) - Extra **10% OFF** qualifying laptops and tech via SheerID / Dell Rewards.
+* [HP Education Store (US)](https://www.hp.com/us-en/shop/cv/students) - Exclusive student discounts with school email verification.
+* [Lenovo Education Store (US)](https://www.lenovo.com/us/en/landingpage/students-and-teachers/) / [China](https://m.lenovo.com.cn/page/xs/educationds.html) - Student & teacher discounts (ID.me in the US; CHSI verification in China).
+* [Samsung Education Offers (US)](https://www.samsung.com/us/shop/offer-program/education/) - Education pricing on Galaxy devices, monitors, and laptops via Samsung Offer Program.
+* [DJI Education (China)](https://store.dji.com/cn/pages/education) - Student and educator discount coupons.
+* [Logitech](https://www.logitech.com/en-us/sheer-id.html) - Up to **20%–25% OFF** peripherals and accessories via SheerID.
+* [Bose](https://www.bose.com/idme-group-discounts-program) - Student discounts on headphones and audio gear via ID.me.
+* [Razer Education](https://www.razer.com/education) - **15% OFF** peripherals and **5% OFF** laptops via school email or UNiDAYS.
+* [Sony EDU (Alpha Universe)](https://alphauniverse.com/edu/) - Education rebates and creator community perks on Sony cameras and lenses.
+
+## Media, Streaming & Lifestyle
+
 * [Apple Music Student Plan (China)](https://support.apple.com/zh-cn/106008) - **7 RMB/month** (up to 48 months, annual UNiDAYS verification).
 * [Spotify Premium Student](https://www.spotify.com/us/student/) - **\$6.99/month** in the US (includes Hulu with ads; up to 4 years, annual SheerID verification).
 * [YouTube Premium Student](https://www.youtube.com/premium/student) - **\$8.99/month** in the US (includes YouTube Music; annual SheerID verification).
 * [Amazon Prime (Prime for Young Adults / Student)](https://www.amazon.com/amazonprime) - **6-month free trial**, then 50% OFF (~\$7.49/mo or \$69/yr in the US).
-* [Microsoft Education Store (China)](https://www.microsoftstore.com.cn/student) - Student discounts on Surface devices and accessories.
-* [Microsoft 365 Education (formerly Office 365 Education)](https://signup.microsoft.com/signup?sku=Education) - Free A1 tier OneDrive storage is now capped at **100 GB** (no longer 1 TB / unlimited).
-* [WPS 365 Education (China)](https://365.wps.cn) - Campus-licensed cloud sync, PDF conversion, and Office features via university SSO.
-* [DJI Education (China)](https://store.dji.com/cn/pages/education) - Student and educator discount coupons.
-* **More China campus perks (CHSI / Student ID verification)**: NetEase Cloud Music student vinyl VIP (~5 RMB/mo for ages 14–22 / verified students), Baidu Netdisk campus VIP/SVIP discounts, and student pricing at JD.com, Huawei Mall, Lenovo, and Samsung education stores.
+* [Hulu Student](https://www.hulu.com/student) - Discounted monthly student streaming plan via SheerID.
+* [Peacock Student](https://www.peacocktv.com/student) - **\$6.99/month** for 12 months via SheerID verification.
+* [Tidal](https://tidal.com/pricing) - Discounted HiFi music streaming student plan via SheerID.
+* [Headspace](https://www.headspace.com/studentplan) - **\$9.99/year** US student plan for meditation and mindfulness via SheerID.
+* [Calm](https://www.calm.com/students) - Up to **50%–60% OFF** annual subscription via Student Beans.
+* [Nike](https://www.nike.com/help/a/student-discount) - **10% OFF** eligible items via SheerID / UNiDAYS.
+* [Adidas](https://www.adidas.com/us/students) - Student promo discounts via UNiDAYS / Student Beans.
+* **More China campus perks (CHSI / Student ID verification inside apps)**: NetEase Cloud Music student vinyl VIP (~5 RMB/mo for ages 14–22 / verified students), QQ Music student card, Baidu Netdisk campus VIP/SVIP discounts, Tencent Video / iQIYI student VIP plans, and student pricing at JD.com, Huawei Mall, and Xiaomi Store.
 
 ---
 
@@ -144,6 +194,10 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 <details>
 <summary>Click to view items removed in the 2026-12 audit</summary>
 
+- **Cursor Pro 1-year free student program** (discontinued for new sign-ups due to abuse)
+- **Miro free Education plan** (paused accepting new applications)
+- **Webflow student CMS discount** (discontinued)
+- **Coda `/students` page** (merged into Superhuman Docs; legacy `/students` returns 404 and legacy edu discounts do not apply to new unified bundles)
 - **REALWAY bed risers** (spam under Apple Education Store, unrelated redirect)
 - **Abstract** (`goabstract.com` discontinued; domain redirects to an unrelated contractor website)
 - **iThoughts** (toketaWare ceased trading on Jan 30, 2024)
