@@ -8,6 +8,7 @@ A curated collection of verified education discounts for students, educators, an
 
 ## Table of Contents
 
+- [AI Study Tools](#ai-study-tools)
 - [Development & DevTools](#development--devtools)
 - [Design & Creative](#design--creative)
 - [Productivity, Notes & Writing](#productivity-notes--writing)
@@ -15,7 +16,6 @@ A curated collection of verified education discounts for students, educators, an
 - [Academic & Engineering](#academic--engineering)
 - [Cloud & VPS](#cloud--vps)
 - [GitHub Student Developer Pack](#github-student-developer-pack)
-- [AI Study Tools](#ai-study-tools)
 - [Academic Memberships](#academic-memberships)
 - [Reading & Learning](#reading--learning)
 - [Hardware & Official Stores](#hardware--official-stores)
@@ -23,6 +23,12 @@ A curated collection of verified education discounts for students, educators, an
 - [Removed / Discontinued](#removed--discontinued)
 
 ---
+
+## AI Study Tools
+
+* [Google Gemini (Google AI Pro / Plus for Students)](https://gemini.google/students/) - **12 months free** for eligible university students verified via SheerID (plan & regional availability vary).
+* [Perplexity Education Pro](https://www.perplexity.ai/students) - **50% OFF** Perplexity Pro (~\$10/mo) for verified students and educators via SheerID.
+* [Replit Core](https://replit.com/edu) - **50% OFF** Replit Core (~\$10/mo, includes Replit Agent) with verified school email.
 
 ## Development & DevTools
 
@@ -135,12 +141,6 @@ Highlights available through [GitHub Education](https://github.com/education) (p
 * **DevTools**: JetBrains IDEs, GitKraken, Tower
 * **Learning**: DataCamp, Frontend Masters, Educative
 * **Other**: Stripe, CARTO, Bitnami, Travis CI, Transifex, Unreal Engine
-
-## AI Study Tools
-
-* [Google Gemini (Google AI Pro / Plus for Students)](https://gemini.google/students/) - **12 months free** for eligible university students verified via SheerID (plan & regional availability vary).
-* [Perplexity Education Pro](https://www.perplexity.ai/students) - **50% OFF** Perplexity Pro (~\$10/mo) for verified students and educators via SheerID.
-* [Replit Core](https://replit.com/edu) - **50% OFF** Replit Core (~\$10/mo, includes Replit Agent) with verified school email.
 
 ## Academic Memberships
 

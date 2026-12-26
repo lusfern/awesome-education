@@ -8,6 +8,7 @@
 
 ## 目录
 
+- [AI 学习工具](#ai-学习工具)
 - [开发与技术](#开发与技术)
 - [设计与创意](#设计与创意)
 - [效率、笔记与写作](#效率笔记与写作)
@@ -15,7 +16,6 @@
 - [学术与工程软件](#学术与工程软件)
 - [云服务与 VPS](#云服务与-vps)
 - [GitHub Student Developer Pack](#github-student-developer-pack)
-- [AI 学习工具](#ai-学习工具)
 - [学术会员资格](#学术会员资格)
 - [阅读与在线教育](#阅读与在线教育)
 - [硬件与官方商店](#硬件与官方商店)
@@ -23,6 +23,12 @@
 - [已失效 / 停用说明](#已失效--停用说明)
 
 ---
+
+## AI 学习工具
+
+* [Google Gemini（Google AI Pro / Plus 学生方案）](https://gemini.google/students/) - 符合条件的高校学生通过 SheerID 验证可享 **12 个月免费**（具体方案与可用地区以页面为准）。
+* [Perplexity Education Pro](https://www.perplexity.ai/students) - **5 折**（约 \$10/月），面向经 SheerID 验证的高校学生与教师。
+* [Replit Core](https://replit.com/edu) - **5 折**（约 \$10/月，含 Replit Agent 等权益），需学校邮箱认证。
 
 ## 开发与技术
 
@@ -135,12 +141,6 @@
 * **开发工具**：JetBrains IDEs、GitKraken、Tower
 * **学习平台**：DataCamp、Frontend Masters、Educative 等
 * **其他工具**：Stripe、CARTO、Bitnami、Travis CI、Transifex、Unreal Engine
-
-## AI 学习工具
-
-* [Google Gemini（Google AI Pro / Plus 学生方案）](https://gemini.google/students/) - 符合条件的高校学生通过 SheerID 验证可享 **12 个月免费**（具体方案与可用地区以页面为准）。
-* [Perplexity Education Pro](https://www.perplexity.ai/students) - **5 折**（约 \$10/月），面向经 SheerID 验证的高校学生与教师。
-* [Replit Core](https://replit.com/edu) - **5 折**（约 \$10/月，含 Replit Agent 等权益），需学校邮箱认证。
 
 ## 学术会员资格
 
