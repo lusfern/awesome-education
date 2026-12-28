@@ -49,6 +49,8 @@ A curated collection of verified education discounts for students, educators, an
 * [Linear](https://linear.app/docs/billing-and-plans) - **100% OFF for 1 year** on Basic/Business plans for full-time students & clubs (75% OFF for staff; email `support@linear.app` from your `.edu` address with proof of enrollment).
 * [Azure Education Hub (formerly Microsoft Imagine)](https://learn.microsoft.com/zh-cn/azure/education-hub/azure-dev-tools-teaching/program-faq) - Free developer tools and learning resources for students.
 
+- [dpeakm Freebies](https://dpeakm.com/freebies/) - Verified student discounts and free credits guides in Chinese, card/region requirements noted.
+
 ## Design & Creative
 
 * [Figma](https://www.figma.com/education/) - **Free** Professional plan for verified students and educators.
