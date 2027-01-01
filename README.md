@@ -121,6 +121,7 @@ A curated collection of verified education discounts for students, educators, an
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
 * [Malwarebytes](https://www.malwarebytes.com/student) - **50% OFF** device security and anti-malware protection with student verification.
 * [1001 Record](https://1001record.com/educational-discount) - **60% OFF** macOS screen recording and annotation app for students and educators.
+* [Glide for Mac](https://www.glidemac.com/en/#pricing) - **35% OFF** lifetime Pro licenses for verified students and educators (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`). Lightweight native Swift macOS utility for mouse gestures, driverless side buttons, independent scroll reversal, and window snapping.
 
 ## Academic & Engineering
 

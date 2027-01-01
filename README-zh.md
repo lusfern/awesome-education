@@ -121,6 +121,7 @@
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **8 折**（教育与非营利组织），数据恢复工具。
 * [Malwarebytes](https://www.malwarebytes.com/student) - **5 折**，设备安全与反恶意软件防护（需学生身份验证）。
 * [1001 Record](https://1001record.com/educational-discount) - **4 折（60% OFF）**，macOS 高清录屏与实时标注工具。
+* [Glide for Mac](https://www.glidemac.com/en/#pricing) - **6.5 折（35% OFF）**购买 Pro 终身授权（需通过 `.edu`、`.ac.uk`、`.ac.jp`、`.edu.au` 等学术邮箱验证），轻量级原生 Swift macOS 鼠标增强工具，支持鼠标手势、免驱侧键映射、独立滚轮反转与窗口分屏。
 
 ## 学术与工程软件
 
