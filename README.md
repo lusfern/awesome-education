@@ -150,6 +150,7 @@ A curated collection of verified education discounts for students, educators, an
 * [Huawei Cloud Education](https://www.huaweicloud.com/edu/) - Campus cloud server plans, learning resources, and certifications.
 * [DigitalOcean](https://www.digitalocean.com/) - Free trial credits available through the GitHub Student Developer Pack.
 * [AWS Educate](https://aws.amazon.com/education/awseducate/) - **Free** cloud computing training, hands-on labs, and career pathways from AWS for students and educators.
+* [JustMac.app](https://justmac.app/en/mac-for-students) - Rent a real Mac in the browser by the day or week to build and upload iOS apps with Xcode. **10% off** one payment with the code STUDENT10.
 
 ## GitHub Student Developer Pack
 
