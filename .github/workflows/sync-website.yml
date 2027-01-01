@@ -3,7 +3,7 @@ name: Sync Website
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - "README.md"
       - "README-zh.md"
