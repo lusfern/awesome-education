@@ -27,8 +27,19 @@ A curated collection of verified education discounts for students, educators, an
 ## AI Study Tools
 
 * [Google Gemini (Google AI Pro / Plus for Students)](https://gemini.google/students/) - **12 months free** for eligible university students verified via SheerID (plan & regional availability vary).
+* [GitHub Copilot Student](https://github.com/education) - **Free** GitHub Copilot Pro AI coding assistant in VS Code, JetBrains, and Neovim for verified students via the GitHub Student Developer Pack.
 * [Perplexity Education Pro](https://www.perplexity.ai/students) - **50% OFF** Perplexity Pro (~\$10/mo) for verified students and educators via SheerID.
+* [ElevenLabs](https://elevenlabs.io/students) - **3 months free** Creator plan + **1 year free** ElevenReader for verified students (school email / SheerID).
+* [v0 by Vercel](https://v0.app) - **v0 for Students** monthly AI UI generation credits for eligible university students with a `.edu` or institutional email.
+* [Lovable](https://lovable.dev/students) - **50% OFF** Lovable Pro for up to 12 months for verified university students aged 18+ (AI full-stack app builder; school email verification).
+* [Bolt (bolt.new)](https://bolt.new) - **50% OFF** Bolt Pro for up to 1 year for verified post-secondary students via SheerID (AI web app builder).
 * [Replit Core](https://replit.com/edu) - **50% OFF** Replit Core (~\$10/mo, includes Replit Agent) with verified school email.
+* [Raycast AI (Raycast Pro)](https://www.raycast.com/pricing) - **50% OFF** Raycast Pro with student verification (includes Raycast AI multi-model chat, Quick AI, and cloud sync).
+* [Consensus](https://consensus.app/pricing/) - **Up to 40% OFF** paid plans for AI-powered academic paper search and citation synthesis (`.edu` / school email verification).
+* [Elicit](https://elicit.com/pricing) - **Academic Pricing** tier for students and researchers (Academic Plus ~\$11/mo billed yearly for AI literature review and data extraction).
+* [SciSpace](https://scispace.com/pricing) - **30% OFF** yearly plans for AI paper reading, Copilot, and literature review (apply official code `SCI30` at checkout).
+* [Otter.ai](https://otter.ai/pricing) - **20% OFF** Otter Pro (monthly or annual) for AI lecture transcription and study notes (sign up with a `.edu` email).
+* [Runway](https://runwayml.com/pricing) - **25% OFF** individual paid plans for AI video generation and editing (verified students and educators via SheerID).
 
 ## Development & DevTools
 

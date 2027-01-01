@@ -27,8 +27,19 @@
 ## AI 学习工具
 
 * [Google Gemini（Google AI Pro / Plus 学生方案）](https://gemini.google/students/) - 符合条件的高校学生通过 SheerID 验证可享 **12 个月免费**（具体方案与可用地区以页面为准）。
+* [GitHub Copilot Student](https://github.com/education) - 通过 GitHub 学生开发包 **免费** 使用 GitHub Copilot Pro AI 编程助手（支持 VS Code、JetBrains、Neovim 等）。
 * [Perplexity Education Pro](https://www.perplexity.ai/students) - **5 折**（约 \$10/月），面向经 SheerID 验证的高校学生与教师。
+* [ElevenLabs](https://elevenlabs.io/students) - 经学校邮箱或 SheerID 验证的学生可享 Creator 计划 **3 个月免费** + ElevenReader 语音朗读 **1 年免费**。
+* [v0 by Vercel](https://v0.app) - **v0 for Students** 学生计划，使用 `.edu` 或高校邮箱验证可领取 AI 前端 UI 生成月度额度。
+* [Lovable](https://lovable.dev/students) - **5 折**订阅 Lovable Pro（最长 12 个月，面向 18 岁以上高校学生，AI 全栈应用生成工具，需学校邮箱验证）。
+* [Bolt（bolt.new）](https://bolt.new) - **5 折**订阅 Bolt Pro（最长 1 年，经 SheerID 验证的高校学生可用，AI 网页应用构建工具）。
 * [Replit Core](https://replit.com/edu) - **5 折**（约 \$10/月，含 Replit Agent 等权益），需学校邮箱认证。
+* [Raycast AI（Raycast Pro）](https://www.raycast.com/pricing) - **5 折**订阅 Raycast Pro（学生认证可用，内含 Raycast AI 多模型对话、Quick AI 与云同步）。
+* [Consensus](https://consensus.app/pricing/) - 付费方案最高 **6 折（40% OFF）**，AI 学术论文检索与文献结论聚合工具（需 `.edu` 或学校邮箱验证）。
+* [Elicit](https://elicit.com/pricing) - 提供专属 **Academic 学术定价**（Academic Plus 年付约 \$11/月，低于商业价），AI 文献综述与论文信息提取工具。
+* [SciSpace](https://scispace.com/pricing) - 年付方案 **7 折（30% OFF）**，AI 论文精读与科研辅助工具（结账使用官方学生码 `SCI30`）。
+* [Otter.ai](https://otter.ai/pricing) - Otter Pro **8 折（20% OFF）**（月付/年付均适用），AI 课堂录音转写与笔记工具（需 `.edu` 邮箱注册）。
+* [Runway](https://runwayml.com/pricing) - 个人付费方案 **75 折（25% OFF）**，AI 视频生成与剪辑工具（面向经 SheerID 验证的学生与教师）。
 
 ## 开发与技术
 
