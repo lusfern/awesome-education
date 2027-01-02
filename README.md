@@ -102,6 +102,7 @@ A curated collection of verified education discounts for students, educators, an
 ## Video, Audio & Screen Recording
 
 * [Screen Studio](https://screen.studio/license/request-educational-discount) - **40% OFF** macOS screen recorder for polished demos and tutorials (automatically claim with a `.edu` / school email, or email `team@screen.studio` with student ID proof).
+* [FocuSee](https://focusee.ai/education-discount.htm) - **30% OFF** macOS & Windows screen recorder with auto-zoom and demo video editing, valid on annual and lifetime plans (verify via school email code; excludes FocuSee AI Credits).
 * [CleanShot X](https://cleanshot.com/) - **30% OFF** Mac screenshot & screen recording tool (apply with a `.edu` / school email; also included in Setapp).
 * [1001 Record](https://1001record.com/educational-discount) - **60% OFF** macOS screen recording and annotation app for students and educators.
 * [Capto](https://www.globaldelight.com/capto/educators) - Educational discount for screen recording & video editing.

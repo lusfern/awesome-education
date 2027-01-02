@@ -102,6 +102,7 @@
 ## 视频、音频与录屏
 
 * [Screen Studio](https://screen.studio/license/request-educational-discount) - **6 折（40% OFF）**，macOS 专业录屏与演示视频制作工具（使用 `.edu` 等学校邮箱自动获取折扣码，无校园邮箱可发学生证等证明至 `team@screen.studio` 申请）。
+* [FocuSee](https://focusee.ai/education-discount.htm) - **7 折（30% OFF）**，跨平台（macOS / Windows）智能录屏与自动缩放演示视频制作工具，年付与买断版均适用（使用学校邮箱接收验证码即可解锁；注：教育方案不含 FocuSee AI 积分）。
 * [CleanShot X](https://cleanshot.com/) - **7 折（30% OFF）**，macOS 截图与录屏工具（凭 `.edu` 等学校邮箱申请，也包含在 Setapp 中）。
 * [1001 Record](https://1001record.com/educational-discount) - **4 折（60% OFF）**，macOS 高清录屏与实时标注工具。
 * [Capto](https://www.globaldelight.com/capto/educators) - 面向教育用户提供优惠，屏幕录像与视频编辑工具。
