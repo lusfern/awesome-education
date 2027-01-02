@@ -69,6 +69,7 @@ A curated collection of verified education discounts for students, educators, an
 * [Mapbox](https://www.mapbox.com/education) - Educational resources and mapping platform perks for students and educators.
 * [Blackfire.io](https://www.blackfire.io/students/) - **Free** Profiler subscription for students and teachers to measure and optimize application performance.
 * [Simple Analytics](https://dashboard.simpleanalytics.com/students) - **12 months free** Starter plan for privacy-first website analytics (apply with a school email or GitHub Student Developer Pack).
+* [Proxyman](https://proxyman.com/education) - **50% OFF** educational license for native macOS HTTP/HTTPS debugging proxy (email `support@proxyman.com` from your school email to apply).
 
 ## Design & Creative
 
@@ -89,6 +90,14 @@ A curated collection of verified education discounts for students, educators, an
 * [Deckset](https://www.deckset.com/edu/) - **50% OFF** Markdown presentation tool.
 * [Hype](https://tumult.com/store-edu/) - **40% OFF** HTML5 animation tool.
 * [Curio Professional](https://www.zengobi.com/curio/#buyacademic) - **35% OFF**.
+* [SideFX Houdini](https://www.sidefx.com/learn-main-menu/academic-programs/) - **Free** Houdini Apprentice learning edition, plus heavily discounted Houdini Education licenses for procedural 3D and VFX.
+* [Chaos V-Ray](https://www.chaos.com/education/students) - Heavily discounted V-Ray / Chaos Education Collection annual licenses for verified students and educators (3D architectural and VFX rendering).
+* [KeyShot](https://www.keyshot.com/education/) - Heavily discounted annual educational licenses for verified students and faculty (industrial design and product rendering).
+* [Lumion](https://lumion.com/product/educational-licenses) - **Free** Lumion Pro educational licenses for eligible students, lecturers, and academic architectural visualization programs.
+* [Foundry (Nuke / Mari / Modo)](https://www.foundry.com/education/students) - Discounted student annual license (**\$99 / year**) covering Nuke, Mari, Modo, and VFX post-production tools.
+* [ProtoPie](https://www.protopie.io/plans) - Dedicated education plans for students and teachers for high-fidelity interactive prototyping.
+* [CLO 3D](https://www.clo3d.com/en/pricing) - **50% OFF** student subscription (\$25/mo vs. \$50/mo individual) for 3D garment design and virtual prototyping.
+* [Marvelous Designer](https://www.marvelousdesigner.com/pricing?type=academic) - Discounted Academic monthly and annual plans for students and educators (3D cloth and apparel simulation).
 
 ## Video, Audio & Screen Recording
 
@@ -103,6 +112,8 @@ A curated collection of verified education discounts for students, educators, an
 * [Steinberg (Cubase / Dorico / Nuendo)](https://www.steinberg.net/education/) - ~**40% OFF** educational single-user licenses for students and educators (student ID / enrollment proof required; non-commercial use).
 * [Bitwig Studio EDU](https://www.bitwig.com/buy/bitwig-studio-edu/) - Discounted EDU license for university students, faculty, and staff (verify with school/faculty ID after purchase; commercial use permitted).
 * [iZotope](https://izotope.com/pages/education) - **50% OFF** full single-product audio production, repair, and mastering plugins (Ozone, RX, Neutron, etc.) for eligible students and educators.
+* [FabFilter](https://www.fabfilter.com/shop/educational-discounts) - **50% OFF** individual plugins and bundles (Pro-Q, etc.) for students and teachers with academic proof.
+* [Soundtoys](https://www.soundtoys.com/product/academic-bundle/) - Heavily discounted Soundtoys 5 Academic bundle for verified students and educators (classic audio effects suite).
 
 ## Productivity, Notes & Writing
 
@@ -133,6 +144,9 @@ A curated collection of verified education discounts for students, educators, an
 * [Lucidchart](https://lucid.co/lucidchart/use-cases/education) - **Free** Education account for online flowcharts and architecture diagrams (verified school email required).
 * [Basecamp](https://basecamp.com/discounts) - **Free** accounts for teachers and students for team collaboration and project management (apply with a school email).
 * [RoboForm](https://www.roboform.com/promotions/college) - **12 months free** RoboForm Premium password manager for college students and professors, with discounted renewal thereafter.
+* [PDF Expert](https://pdfexpert.com/experience/students) - **30% OFF** educational discount on Readdle's flagship macOS/iPadOS PDF reader, annotator, and editor.
+* [Scrivener](https://www.literatureandlatte.com/store/scrivener) - Discounted perpetual educational license for long-form writing, theses, and manuscripts (macOS & Windows).
+* [RemNote](https://www.remnote.com/pricing) - **25% OFF** education discount on RemNote Pro for students and educators (networked notes + spaced repetition flashcards; school email required).
 
 ## Utilities & System Tools
 

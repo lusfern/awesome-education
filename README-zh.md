@@ -69,6 +69,7 @@
 * [Mapbox](https://www.mapbox.com/education) - 面向学生与教师提供地图开发教育资源与开发额度。
 * [Blackfire.io](https://www.blackfire.io/students/) - 面向学生与教师**免费**提供 Profiler 订阅，用于代码性能剖析与瓶颈定位。
 * [Simple Analytics](https://dashboard.simpleanalytics.com/students) - **12 个月免费** Starter 方案，隐私优先的网站统计分析工具（支持学校邮箱或 GitHub 教育包认证）。
+* [Proxyman](https://proxyman.com/education) - **5 折（50% OFF）**教育授权，macOS 原生现代 HTTP/HTTPS 抓包调试工具（使用学校邮箱发邮件至 `support@proxyman.com` 申请）。
 
 ## 设计与创意
 
@@ -89,6 +90,14 @@
 * [Deckset](https://www.deckset.com/edu/) - **5 折**，基于 Markdown 的幻灯片演示工具。
 * [Hype](https://tumult.com/store-edu/) - **6 折**，HTML5 动画制作工具。
 * [Curio Professional](https://www.zengobi.com/curio/#buyacademic) - **6.5 折**，创意与研究笔记白板工具。
+* [SideFX Houdini](https://www.sidefx.com/learn-main-menu/academic-programs/) - **免费**提供 Houdini Apprentice 学习版，另提供低价 Houdini Education 完整教育授权（程序化 3D 与影视特效行业标杆）。
+* [Chaos V-Ray](https://www.chaos.com/education/students) - 面向学生与教师提供大幅折扣的 V-Ray / Chaos 教育版合集授权（建筑、工业与影视 3D 渲染标杆）。
+* [KeyShot](https://www.keyshot.com/education/) - 面向在校学生与教师提供大幅折扣的教育年付授权，工业设计与产品实时渲染软件。
+* [Lumion](https://lumion.com/product/educational-licenses) - **免费**教育授权（Lumion Pro，面向学生、讲师与学术项目），建筑与景观可视化渲染软件。
+* [Foundry（Nuke / Mari / Modo）](https://www.foundry.com/education/students) - 学生专属低价年付授权（**\$99 / 年**，涵盖 Nuke、Mari、Modo 等影视后期合成与 3D 套件）。
+* [ProtoPie](https://www.protopie.io/plans) - 面向学生与教师提供专属教育方案，高保真交互原型设计工具。
+* [CLO 3D](https://www.clo3d.com/en/pricing) - **5 折（50% OFF）**（学生 \$25/月 vs 个人 \$50/月），3D 服装建模与虚拟打版软件。
+* [Marvelous Designer](https://www.marvelousdesigner.com/pricing?type=academic) - 面向学生与教职工提供 Academic 专属折扣订阅方案，专业 3D 布料与服装仿真工具。
 
 ## 视频、音频与录屏
 
@@ -103,6 +112,8 @@
 * [Steinberg（Cubase / Dorico / Nuendo）](https://www.steinberg.net/education/) - 面向学生与教师提供约 **6 折（40% OFF）**教育版单用户授权（需提交学生证/在读证明审核，非商用）。
 * [Bitwig Studio EDU](https://www.bitwig.com/buy/bitwig-studio-edu/) - 面向高校学生与教职工提供大幅折扣的 EDU 教育授权（购买后提交学生/教职工证明激活，且允许商用）。
 * [iZotope](https://izotope.com/pages/education) - **5 折（50% OFF）**单品正版音频制作、修复与母带混音插件（Ozone、RX、Neutron 等，面向在校师生，需教育身份验证）。
+* [FabFilter](https://www.fabfilter.com/shop/educational-discounts) - **5 折（50% OFF）**单品与套装教育折扣，口碑顶级的 Pro-Q 等混音与母带处理插件（需上传学生或教师证明审核）。
+* [Soundtoys](https://www.soundtoys.com/product/academic-bundle/) - 学术版特惠（Soundtoys 5 Academic 套装面向学生与教师大幅降价），经典音频效果器全家桶。
 
 ## 效率、笔记与写作
 
@@ -133,6 +144,9 @@
 * [Lucidchart](https://lucid.co/lucidchart/use-cases/education) - **免费**教育账户，在线流程图、系统架构图与协作绘图工具（需学校邮箱认证）。
 * [Basecamp](https://basecamp.com/discounts) - 面向学生与教师**免费**提供团队协作与项目管理账户（使用学校邮箱申请）。
 * [RoboForm](https://www.roboform.com/promotions/college) - 高校学生与教授可享 **1 年免费** Premium 密码管理，之后续费享大幅教育折扣。
+* [PDF Expert](https://pdfexpert.com/experience/students) - **7 折（30% OFF）**教育专属优惠，Readdle 出品的 macOS/iPadOS 顶级 PDF 阅读、批注与编辑工具。
+* [Scrivener](https://www.literatureandlatte.com/store/scrivener) - 提供买断制教育授权折扣，面向长篇写作、毕业论文与书籍创作的经典写作软件（支持 macOS / Windows）。
+* [RemNote](https://www.remnote.com/pricing) - **7.5 折（25% OFF）**教育折扣，结合双链笔记与间隔重复闪卡的深度学习工具（需学校邮箱认证）。
 
 ## 系统与实用工具
 
