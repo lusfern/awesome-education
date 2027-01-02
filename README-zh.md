@@ -186,6 +186,7 @@
 * [华为云 · 高校生态 / 云创校园](https://www.huaweicloud.com/edu/) - 面向全日制在校大学生提供云服务器学生专享价、学习资源与认证支持。
 * [DigitalOcean](https://www.digitalocean.com/) - 通过 GitHub Student Developer Pack 可领取免费体验额度（具体额度以包内最新页面为准）。
 * [AWS Educate](https://aws.amazon.com/education/awseducate/) - **免费**面向学生与教师的 AWS 云计算技能课程、动手实验环境与职业学习路径。
+* [JustMac.app](https://justmac.app/en/mac-for-students) - 在浏览器中按天或按周租用真实 Mac，用 Xcode 构建并上传 iOS 应用。使用优惠码 STUDENT10 可享单次付款 **9 折**优惠。
 
 ## GitHub Student Developer Pack
 
