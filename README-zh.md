@@ -11,6 +11,7 @@
 - [AI 学习工具](#ai-学习工具)
 - [开发与技术](#开发与技术)
 - [设计与创意](#设计与创意)
+- [视频、音频与录屏](#视频音频与录屏)
 - [效率、笔记与写作](#效率笔记与写作)
 - [系统与实用工具](#系统与实用工具)
 - [学术与工程软件](#学术与工程软件)
@@ -83,14 +84,25 @@
 * [Rhino 3D](https://www.rhino3d.com/en/for/education/) - 约 **2 折（80% OFF）**买断制教育授权（无水印，且**毕业后仍可合法商用**，需上传在读证明）。
 * [SketchUp](https://sketchup.trimble.com/en/plans-and-pricing) - K-12 师生可免费使用 *SketchUp for Schools*，高校师生享教育订阅折扣。
 * [Capture One](https://www.captureone.com/en/education) - 学生 **2.5 折（75% OFF）**、教师 3.5 折，适用于 All in One 订阅方案（SheerID 验证）。
-* [Ableton Live](https://www.ableton.com/en/shop/education/) - Standard / Suite **5 折**（全功能无阉割，购买后上传学生证明验证），专业音乐制作软件。
-* [Avid Pro Tools](https://www.avid.com/education) - 面向师生提供 EDU 专属低价年付订阅（通过 Proxi.id 验证）。
 * [BeLight Software 全家桶](https://www.belightsoft.com/store/nonprofit) - **7 折**，包含 Printworks、Swift Publisher、Art Text、Labels & Addresses、Disc Cover、Business Card Composer、Concealer、Image Tricks Pro、Get Backup Pro 等。
 * [RapidWeaver](https://www.realmacsoftware.com/store/) - 教育/非营利可享 **5 折**，macOS 网站构建工具。
 * [Deckset](https://www.deckset.com/edu/) - **5 折**，基于 Markdown 的幻灯片演示工具。
 * [Hype](https://tumult.com/store-edu/) - **6 折**，HTML5 动画制作工具。
 * [Curio Professional](https://www.zengobi.com/curio/#buyacademic) - **6.5 折**，创意与研究笔记白板工具。
+
+## 视频、音频与录屏
+
+* [Screen Studio](https://screen.studio/license/request-educational-discount) - **6 折（40% OFF）**，macOS 专业录屏与演示视频制作工具（使用 `.edu` 等学校邮箱自动获取折扣码，无校园邮箱可发学生证等证明至 `team@screen.studio` 申请）。
+* [CleanShot X](https://cleanshot.com/) - **7 折（30% OFF）**，macOS 截图与录屏工具（凭 `.edu` 等学校邮箱申请，也包含在 Setapp 中）。
+* [1001 Record](https://1001record.com/educational-discount) - **4 折（60% OFF）**，macOS 高清录屏与实时标注工具。
 * [Capto](https://www.globaldelight.com/capto/educators) - 面向教育用户提供优惠，屏幕录像与视频编辑工具。
+* [Boris FX Suite](https://vfx.borisfx.com/student-license) - **免费** 1 年教育授权（仅收 \$5 审核手续费），涵盖 Sapphire、Continuum、Mocha Pro、Silhouette、SynthEyes 等影视后期与特效插件全家桶（通过 Proxi.id 验证全日制影视后期相关专业学生身份）。
+* [Wondershare Filmora（万兴喵影国际版）](https://www.wondershare.com/education.html) - 提供学生与教师专属教育折扣（通过 Student Beans 认证），跨平台视频剪辑工具（Wondershare 教育商店亦涵盖 UniConverter、EdrawMax 等）。
+* [Ableton Live](https://www.ableton.com/en/shop/education/) - Standard / Suite **5 折**（全功能无阉割，购买后上传学生证明验证），专业音乐制作软件。
+* [Avid Pro Tools](https://www.avid.com/education) - 面向师生提供 EDU 专属低价年付订阅（通过 Proxi.id 验证）。
+* [Steinberg（Cubase / Dorico / Nuendo）](https://www.steinberg.net/education/) - 面向学生与教师提供约 **6 折（40% OFF）**教育版单用户授权（需提交学生证/在读证明审核，非商用）。
+* [Bitwig Studio EDU](https://www.bitwig.com/buy/bitwig-studio-edu/) - 面向高校学生与教职工提供大幅折扣的 EDU 教育授权（购买后提交学生/教职工证明激活，且允许商用）。
+* [iZotope](https://izotope.com/pages/education) - **5 折（50% OFF）**单品正版音频制作、修复与母带混音插件（Ozone、RX、Neutron 等，面向在校师生，需教育身份验证）。
 
 ## 效率、笔记与写作
 
@@ -125,13 +137,11 @@
 ## 系统与实用工具
 
 * [Parallels Desktop](https://www.parallels.com/plans/education/) - **5 折**（Standard / Pro 均适用），Mac 上运行 Windows/Linux 虚拟机工具，需官方教育认证。
-* [CleanShot X](https://cleanshot.com/) - **7 折（30% OFF）**，macOS 截图与录屏工具（凭 `.edu` 等学校邮箱申请，也包含在 Setapp 中）。
 * [iMazing](https://imazing.com/) - **7 折**（使用学校邮箱在官方渠道验证申请），iOS/iPadOS 设备管理软件。
 * [MacPaw（CleanMyMac 等）](https://macpaw.com/macpaw-student-discount) - **7 折**，包含 CleanMyMac 等应用。
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **5 折**（Intuitibits 教育优惠计划），WiFi 无线网络分析工具。
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **8 折**（教育与非营利组织），数据恢复工具。
 * [Malwarebytes](https://www.malwarebytes.com/student) - **5 折**，设备安全与反恶意软件防护（需学生身份验证）。
-* [1001 Record](https://1001record.com/educational-discount) - **4 折（60% OFF）**，macOS 高清录屏与实时标注工具。
 * [Glide for Mac](https://www.glidemac.com/en/#pricing) - **6.5 折（35% OFF）**购买 Pro 终身授权（需通过 `.edu`、`.ac.uk`、`.ac.jp`、`.edu.au` 等学术邮箱验证），轻量级原生 Swift macOS 鼠标增强工具，支持鼠标手势、免驱侧键映射、独立滚轮反转与窗口分屏。
 
 ## 学术与工程软件

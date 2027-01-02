@@ -11,6 +11,7 @@ A curated collection of verified education discounts for students, educators, an
 - [AI Study Tools](#ai-study-tools)
 - [Development & DevTools](#development--devtools)
 - [Design & Creative](#design--creative)
+- [Video, Audio & Screen Recording](#video-audio--screen-recording)
 - [Productivity, Notes & Writing](#productivity-notes--writing)
 - [Utilities & System Tools](#utilities--system-tools)
 - [Academic & Engineering](#academic--engineering)
@@ -83,14 +84,25 @@ A curated collection of verified education discounts for students, educators, an
 * [Rhino 3D](https://www.rhino3d.com/en/for/education/) - ~**80% OFF** perpetual educational license (no watermarks; commercial use permitted even after graduation).
 * [SketchUp](https://sketchup.trimble.com/en/plans-and-pricing) - **Free** for K-12 schools (*SketchUp for Schools*); discounted annual plans for Higher Education students.
 * [Capture One](https://www.captureone.com/en/education) - **75% OFF** for students (65% OFF for teachers) on All in One subscriptions via SheerID.
-* [Ableton Live](https://www.ableton.com/en/shop/education/) - **50% OFF** Standard and Suite editions for eligible students and teachers (full feature set).
-* [Avid Pro Tools](https://www.avid.com/education) - Discounted EDU annual subscriptions for students and teachers (verified via Proxi.id).
 * [BeLight Software](https://www.belightsoft.com/store/nonprofit) - **30% OFF** Printworks, Swift Publisher, Art Text, Labels & Addresses, Disc Cover, Business Card Composer, Concealer, Image Tricks Pro, and Get Backup Pro.
 * [RapidWeaver](https://www.realmacsoftware.com/store/) - **50% OFF** education discount.
 * [Deckset](https://www.deckset.com/edu/) - **50% OFF** Markdown presentation tool.
 * [Hype](https://tumult.com/store-edu/) - **40% OFF** HTML5 animation tool.
 * [Curio Professional](https://www.zengobi.com/curio/#buyacademic) - **35% OFF**.
+
+## Video, Audio & Screen Recording
+
+* [Screen Studio](https://screen.studio/license/request-educational-discount) - **40% OFF** macOS screen recorder for polished demos and tutorials (automatically claim with a `.edu` / school email, or email `team@screen.studio` with student ID proof).
+* [CleanShot X](https://cleanshot.com/) - **30% OFF** Mac screenshot & screen recording tool (apply with a `.edu` / school email; also included in Setapp).
+* [1001 Record](https://1001record.com/educational-discount) - **60% OFF** macOS screen recording and annotation app for students and educators.
 * [Capto](https://www.globaldelight.com/capto/educators) - Educational discount for screen recording & video editing.
+* [Boris FX Suite](https://vfx.borisfx.com/student-license) - **Free** 1-year educational license (\$5 verification fee) covering Sapphire, Continuum, Mocha Pro, Silhouette, SynthEyes, and more for full-time post-production students (verified via Proxi.id).
+* [Wondershare Filmora](https://www.wondershare.com/education.html) - Exclusive student & teacher education pricing via Student Beans for cross-platform video editing (also covers UniConverter, EdrawMax, and other Wondershare apps).
+* [Ableton Live](https://www.ableton.com/en/shop/education/) - **50% OFF** Standard and Suite editions for eligible students and teachers (full feature set).
+* [Avid Pro Tools](https://www.avid.com/education) - Discounted EDU annual subscriptions for students and teachers (verified via Proxi.id).
+* [Steinberg (Cubase / Dorico / Nuendo)](https://www.steinberg.net/education/) - ~**40% OFF** educational single-user licenses for students and educators (student ID / enrollment proof required; non-commercial use).
+* [Bitwig Studio EDU](https://www.bitwig.com/buy/bitwig-studio-edu/) - Discounted EDU license for university students, faculty, and staff (verify with school/faculty ID after purchase; commercial use permitted).
+* [iZotope](https://izotope.com/pages/education) - **50% OFF** full single-product audio production, repair, and mastering plugins (Ozone, RX, Neutron, etc.) for eligible students and educators.
 
 ## Productivity, Notes & Writing
 
@@ -125,13 +137,11 @@ A curated collection of verified education discounts for students, educators, an
 ## Utilities & System Tools
 
 * [Parallels Desktop](https://www.parallels.com/plans/education/) - **50% OFF** Standard and Pro editions for verified students and educators (run Windows/Linux on Mac).
-* [CleanShot X](https://cleanshot.com/) - **30% OFF** Mac screenshot & screen recording tool (apply with a `.edu` / school email; also included in Setapp).
 * [iMazing](https://imazing.com/) - **30% OFF** with school email verification.
 * [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** MacPaw apps.
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **50% OFF** via Intuitibits educational discount program.
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
 * [Malwarebytes](https://www.malwarebytes.com/student) - **50% OFF** device security and anti-malware protection with student verification.
-* [1001 Record](https://1001record.com/educational-discount) - **60% OFF** macOS screen recording and annotation app for students and educators.
 * [Glide for Mac](https://www.glidemac.com/en/#pricing) - **35% OFF** lifetime Pro licenses for verified students and educators (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`). Lightweight native Swift macOS utility for mouse gestures, driverless side buttons, independent scroll reversal, and window snapping.
 
 ## Academic & Engineering
